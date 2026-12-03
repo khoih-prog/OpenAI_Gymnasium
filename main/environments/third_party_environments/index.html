@@ -7,20 +7,21 @@
     <meta property="og:title" content="Gymnasium Documentation" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="A standard API for reinforcement learning and a diverse set of reference environments (formerly Gym)" />
-    <meta property="og:url" content="https://gymnasium.farama.org/environments/third_party_environments.html" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../../genindex/" /><link rel="search" title="Search" href="../../search/" /><link rel="next" title="Gymnasium Basics" href="../../tutorials/gymnasium_basics/" /><link rel="prev" title="Atari" href="../atari/" />
-        <link rel="canonical" href="https://gymnasium.farama.org/environments/third_party_environments.html" />
+    <meta property="og:url" content="https://gymnasium.farama.org/environments/third_party_environments/" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="shortcut icon" href="../../_static/favicon.png"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.1 -->
+<link rel="alternate" type="text/markdown" href="../third_party_environments.md" /><link rel="index" title="Index" href="../../genindex/" /><link rel="search" title="Search" href="../../search/" /><link rel="next" title="Gymnasium Basics" href="../../tutorials/gymnasium_basics/" /><link rel="prev" title="Atari (moved to the Arcade Learning Environment)" href="../atari/" />
+        <link rel="canonical" href="https://gymnasium.farama.org/environments/third_party_environments/" />
+
+    <link rel="shortcut icon" href="../../_static/favicon.svg"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.3 -->
         <title>External Environments - Gymnasium Documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast.css?v=9fbfb63d" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast.css?v=c1bb3f29" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=61a4c737" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast-extensions.css?v=42bfddca" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast-extensions.css?v=229a3378" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/copybutton.css?v=a6a596f6" />
     
     
@@ -245,6 +246,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../api/vector/">Vectorize</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Vectorize</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/wrappers/">Wrappers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../api/vector/autoreset/">Autoreset Mode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/async_vector_env/">AsyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/sync_vector_env/">SyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/utils/">Utility functions</a></li>
@@ -291,7 +293,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../mujoco/walker2d/">Walker2D</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../atari/">Atari</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../atari/">Atari (moved to the Arcade Learning Environment)</a></li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="#">External Environments</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
@@ -305,9 +307,6 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../tutorials/training_agents/">Training Agents</a><input class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><div class="visually-hidden">Toggle navigation of Training Agents</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/">Action Masking in the Taxi Environment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/#running-the-experiment">Running the Experiment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/#visualizing-results">Visualizing Results</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/#results-analysis">Results Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/blackjack_q_learning/">Solving Blackjack with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/frozenlake_q_learning/">Solving Frozenlake with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/mujoco_reinforce/">Training using REINFORCE for Mujoco</a></li>
@@ -319,7 +318,7 @@
 <p class="caption" role="heading"><span class="caption-text">Development</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium">Github</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://arxiv.org/abs/2407.17032">Paper</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7ff1795e8527f6443371c3933bdb52b-Abstract-Datasets_and_Benchmarks_Track.html">Paper</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../gymnasium_release_notes/">Gymnasium Release Notes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../gym_release_notes/">Gym Release Notes</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/README.md">Contribute to the Docs</a></li>
@@ -402,7 +401,7 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <section id="third-party-environments-with-gymnasium">
 <h2>Third-party environments with Gymnasium<a class="headerlink" href="#third-party-environments-with-gymnasium" title="Link to this heading">¶</a></h2>
 <p><em>This page contains environments which are not maintained by Farama Foundation and, as such, cannot be guaranteed to function as intended.</em></p>
-<p><em>If you’d like to contribute an environment, please reach out on <a class="reference external" href="https://discord.gg/MHCFauP67z">Discord</a>, then submit a PR by editing this <a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/environments/third_party_environments.md">file</a>, additional instructions can be found inside that file</em></p>
+<p><em>If you’d like to contribute an environment, please reach out on <a class="reference external" href="https://discord.gg/bnJ6kubTg6">Discord</a>, then submit a PR by editing this <a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/environments/third_party_environments.md">file</a>, additional instructions can be found inside that file</em></p>
 <!-- Template
 - [NAME: SUB_NAME_IF_PRESENT](LINK)
 
@@ -419,15 +418,12 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 -->
 <section id="autonomous-driving-environments">
 <h3>Autonomous Driving environments<a class="headerlink" href="#autonomous-driving-environments" title="Link to this heading">¶</a></h3>
-<p><em>Autonomous Vehicle and traffic management.</em></p>
+<p><em>Autonomous vehicles and traffic management, on the road and in the air.</em></p>
 <ul>
 <li><p><a class="reference external" href="https://github.com/TUDelft-CNS-ATM/bluesky-gym">BlueSky-Gym: Reinforcement Learning Environments for Air Traffic Applications</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.1-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/TUDelft-CNS-ATM/bluesky-gym" /></p>
-<p>A collection of Gymnasium environments for air traffic management tasks, allowing for both civil and urban aviation applications. Build on the open-source air traffic simulator <a class="reference external" href="https://github.com/TUDelft-CNS-ATM/bluesky">BlueSky</a>.</p>
-</li>
-<li><p><a class="reference external" href="https://github.com/upb-lea/gym-electric-motor">gym-electric-motor: Gym environments for electric motor simulations</a></p>
-<p>An environment for simulating a wide variety of electric drives taking into account different types of electric motors and converters.</p>
+<p>A collection of Gymnasium environments for air traffic management tasks, allowing for both civil and urban aviation applications. Built on the open-source air traffic simulator <a class="reference external" href="https://github.com/TUDelft-CNS-ATM/bluesky">BlueSky</a>.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/axelbr/racecar_gym/">racecar_gym: Miniature racecar env using PyBullet</a></p>
 <p>A gym environment for a miniature racecar using the <a class="reference external" href="https://github.com/bulletphysics/bullet3">PyBullet</a> physics engine.</p>
@@ -454,8 +450,9 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <h3>Cybersecurity environments<a class="headerlink" href="#cybersecurity-environments" title="Link to this heading">¶</a></h3>
 <p><em>Interacting with systems and cybersecurity tools.</em></p>
 <ul>
-<li><p><a class="reference external" href="https://github.com/j-klawson/security-gym">Security-Gym</a>
-<a class="reference external" href="https://gymnasium.farama.org/"><img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-%E2%89%A51.0.0-blue" /></a></p>
+<li><p><a class="reference external" href="https://github.com/j-klawson/security-gym">Security-Gym: Continual learning on live Linux server logs and kernel events</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-%3E%3D1.0.0-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/j-klawson/security-gym" /></p>
 <p>A gymnasium environment that sends continuous Linux server log data and kernel events to simulate an environment where an agent runs continually on the Linux server. The action space supports actions an agent can take to react to cybersecurity attacks on the server.</p>
 </li>
 </ul>
@@ -495,6 +492,9 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/StavrosOrf/EV2Gym" /></p>
 <p>EV2Gym is a fully customizable and easily configurable environment for Electric Vehicle (EV) smart charging simulations on a small and large scale. Also, includes non-RL baseline implementations such as mathematical programming, model predictive control, and heuristics.</p>
 </li>
+<li><p><a class="reference external" href="https://github.com/upb-lea/gym-electric-motor">gym-electric-motor: Gym environments for electric motor simulations</a></p>
+<p>An environment for simulating a wide variety of electric drives taking into account different types of electric motors and converters.</p>
+</li>
 </ul>
 </section>
 <section id="environmental-climate-environments">
@@ -526,6 +526,9 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.2.3-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/foreverska/BoltCrypt" /></p>
 <p>BoltCrypt is a lightweight environment featuring procedurally generated dungeons. It challenges Reinforcement Learning agents to navigate complex layouts, solve sokoban-style boulder puzzles, and manage inventory items like keys to reach the exit. BoltCrypt also contains a Natural Language wrapper to enable testing LLM’s long term planning.</p>
+</li>
+<li><p><a class="reference external" href="https://github.com/lucasBertola/Connect-4-Gym-env-Reinforcement-learning">Connect-4-gym : An environment for practicing self playing</a></p>
+<p>Connect-4-Gym is an environment designed for creating AIs that learn by playing against themselves and assigning them an Elo rating. This environment can be used to train and evaluate reinforcement learning agents on the classic board game Connect Four.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/mikelma/craftium">Craftium: an extensible framework for creating RL environments</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.29.1-blue" />
@@ -572,10 +575,15 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/smanolloff/qwop-gym" /></p>
 <p>QWOP is a game about running extremely fast down a 100 meter track. With this Gymnasium environment you can train your own agents and try to beat the current world record (5.0 in-game seconds for humans and 4.7 for AI).</p>
 </li>
-<li><p><a class="reference external" href="https://github.com/kuds/reinforce-tactics">Reinforce Tactics: 2D Turned-Based Strategy Game</a></p>
+<li><p><a class="reference external" href="https://github.com/kuds/reinforce-tactics">Reinforce Tactics: 2D Turn-Based Strategy Game</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.2.1-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/kuds/reinforce-tactics" /></p>
 <p>Reinforce Tactics is a turn-based strategy game designed for reinforcement learning research, combining tactical grid-based combat with an economy system while supporting multiple AI opponent types including rule-based bots, LLM-powered agents, and trainable RL models.</p>
+</li>
+<li><p><a class="reference external" href="https://github.com/lkaesberg/Spatial-Gym">Spatial-Gym: Step-by-step spatial reasoning on SPaRC grid puzzles</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.4.0-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/lkaesberg/Spatial-Gym" /></p>
+<p>Spatial-Gym turns the 1,000 SPaRC grid puzzles into a Gymnasium environment for step-by-step spatial reasoning. The agent draws a line from the start node to the end node one cell at a time (<code class="docutils literal notranslate"><span class="pre">Discrete(4)</span></code>), and the line must obey every rule on the board. An episode ends with a reward of +1 if the path matches a stored solution and -1 otherwise, with +0.01 or -0.01 per step for staying on or leaving a solution path. Observations are either grid arrays or the SPaRC text grid, so the same puzzles work for RL and LLM agents, and an optional mode lets the agent backtrack. Install with <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">Spatial-Gym</span></code>.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/Max-We/Tetris-Gymnasium">Tetris Gymnasium: A fully configurable Gymnasium compatible Tetris environment</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.1-blue" />
@@ -587,21 +595,26 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/trackmania-rl/tmrl" /></p>
 <p>tmrl is a distributed framework for training Deep Reinforcement Learning AIs in real-time applications. It is demonstrated on the TrackMania 2020 video game.</p>
 </li>
+<li><p><a class="reference external" href="https://github.com/Victris-AI/victris-arena-sdk/tree/main/python">Victris Arena: 1v1 bot battles with a live ranked ladder</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-%3E%3D1.1-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/Victris-AI/victris-arena-sdk" /></p>
+<p>Victris Arena is a tile-based 1v1 fighting game with fog of war, a shrinking zone and pickups, where both fighters’ turns resolve together each tick. <code class="docutils literal notranslate"><span class="pre">ArenaEnv</span></code> plays one match per episode against a built-in bot, and <code class="docutils literal notranslate"><span class="pre">ArenaVectorEnv</span></code> and <code class="docutils literal notranslate"><span class="pre">ArenaSelfPlayEnv</span></code> step many matches in one call; the reference <code class="docutils literal notranslate"><span class="pre">Basic</span></code> encoder gives a 9-channel map grid, 19 features and an action mask over 68 discrete actions. The environments run the same match code as the game’s <a class="reference external" href="https://victrisarena.com">public ladder</a>, so a trained policy can connect over a WebSocket and play rated matches against other people’s bots. Install with <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">victris-arena-sim</span></code> (MIT); Stable-Baselines3 and PettingZoo integrations are included.</p>
+</li>
 </ul>
 </section>
 <section id="mathematics-computational">
 <h3>Mathematics / Computational<a class="headerlink" href="#mathematics-computational" title="Link to this heading">¶</a></h3>
 <p><em>Reduce computational compute, prove math theorems, and more.</em></p>
 <ul>
-<li><p><a class="reference external" href="https://github.com/ArchieGertsman/spark-sched-sim">spark-sched-sim: Environments for scheduling DAG jobs in Apache Spark</a></p>
-<p>spark-sched-sim simulates Spark clusters for RL-based job scheduling algorithms. Spark jobs are encoded as directed acyclic graphs (DAGs), providing opportunities to experiment with graph neural networks (GNN’s) in the RL context.</p>
-<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.29.1-blue" />
-<img alt="GitHub stars" src="https://img.shields.io/github/stars/ArchieGertsman/spark-sched-sim" /></p>
-</li>
 <li><p><a class="reference external" href="https://github.com/inpefess/gym-saturation">gym-saturation: Environments used to prove theorems</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.27.1-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/inpefess/gym-saturation" /></p>
 <p>An environment for guiding automated theorem provers based on saturation algorithms (e.g. <a class="reference external" href="https://github.com/vprover/vampire">Vampire</a>).</p>
+</li>
+<li><p><a class="reference external" href="https://github.com/ArchieGertsman/spark-sched-sim">spark-sched-sim: Environments for scheduling DAG jobs in Apache Spark</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.29.1-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/ArchieGertsman/spark-sched-sim" /></p>
+<p>spark-sched-sim simulates Spark clusters for RL-based job scheduling algorithms. Spark jobs are encoded as directed acyclic graphs (DAGs), providing opportunities to experiment with graph neural networks (GNN’s) in the RL context.</p>
 </li>
 </ul>
 </section>
@@ -614,46 +627,50 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/JacopoPan/aerial-autonomy-stack" /></p>
 <p>Multi-drone PX4 and ArduPilot ROS2 control of quadrotors and VTOL planes in Gazebo Sim, with YOLO, LiDAR, Dockerized Gym simulation, and JetPack deployment.</p>
 </li>
+<li><p><a class="reference external" href="https://github.com/argonrobotics-ai/alloy">Alloy: robot learning tasks with cloth, liquids and rigid robots in one scene</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.0.0-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/argonrobotics-ai/alloy" /></p>
+<p>Alloy is an open-source physics engine for robot learning, built on MuJoCo Warp and Newton, supporting rigid robots, cloth, soft bodies, sand and liquids. Its vector environments step many worlds at once on a GPU or a CPU, and <code class="docutils literal notranslate"><span class="pre">gym.make_vec</span></code> builds them after <code class="docutils literal notranslate"><span class="pre">alloy.envs.register_gymnasium()</span></code>. The ready-made tasks include a gripper lift, Franka reach and pick, peg insertion, drawer opening, pouring water into a bowl and an experimental towel fold.</p>
+</li>
 <li><p><a class="reference external" href="https://github.com/ARRC-Rocket/BalloonPoppingChallenge">Balloon Popping Challenge: A 6-DoF Rocket GNC Simulation Gymnasium Environment</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.2.3-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/ARRC-Rocket/BalloonPoppingChallenge" /></p>
-<p>Balloon Popping Challenge is a 6-DoF rocket guidance, navigation, and control (GNC) simulation environment. The environment is designed to simulate an active controlled rocket to pop balloons scattered in the sky. The simulator incorporates realistic physics, including atmospheric conditions and rocket dynamics, to provide a challenging platform for developing and testing GNC algorithms. This project is based on <a class="reference external" href="https://github.com/ARRC-Rocket/BalloonPoppingChallenge">ActiveRocketPy</a>, a fork of open-source software <a class="reference external" href="https://github.com/RocketPy-Team/RocketPy">RocketPy</a>.</p>
+<p>Balloon Popping Challenge is a 6-DoF rocket guidance, navigation, and control (GNC) simulation environment. The environment is designed to simulate an active controlled rocket to pop balloons scattered in the sky. The simulator incorporates realistic physics, including atmospheric conditions and rocket dynamics, to provide a challenging platform for developing and testing GNC algorithms. This project is based on <a class="reference external" href="https://github.com/ARRC-Rocket/ActiveRocketPy">ActiveRocketPy</a>, a fork of open-source software <a class="reference external" href="https://github.com/RocketPy-Team/RocketPy">RocketPy</a>.</p>
 </li>
 <li><p><a class="reference external" href="https://avslab.github.io/bsk_rl/">BSK-RL: Environments for Spacecraft Planning and Scheduling</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.1-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/AVSLab/bsk_rl" /></p>
 <p>BSK-RL is a Python package for constructing Gymnasium environments for spacecraft tasking problems. It is built on top of <a class="reference external" href="http://hanspeterschaub.info/basilisk/">Basilisk</a>, a modular and fast spacecraft simulation framework, making the simulation environments high-fidelity and computationally efficient. BSK-RL also includes a collection of utilities and examples for working with these environments</p>
 </li>
-<li><p><a class="reference external" href="https://github.com/lucasBertola/Connect-4-Gym-env-Reinforcement-learning">Connect-4-gym : An environment for practicing self playing</a></p>
-<p>Connect-4-Gym is an environment designed for creating AIs that learn by playing against themselves and assigning them an Elo rating. This environment can be used to train and evaluate reinforcement learning agents on the classic board game Connect Four.</p>
-</li>
 <li><p><a class="reference external" href="https://github.com/dfki-ric/deformable_gym">deformable_gym: RL environments for grasping deformable objects</a></p>
-<p>A collection of gymnasium environments for learning to grasp 3D deformable objects built with PyBullet and Mujoco.</p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.0.0-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/dfki-ric/deformable_gym" /></p>
+<p>A collection of gymnasium environments for learning to grasp 3D deformable objects built with PyBullet and Mujoco.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/GongXudong/fly-craft">FlyCraft: A Fixed-wing UAV Environment</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.1-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/GongXudong/fly-craft" /></p>
 <p>FlyCraft is a Gymnasium environment for fixed-wing UAV tasks. By default, FlyCraft provides two tasks: attitude control and velocity vector control. These tasks are characterized by their multi-goal and long-horizon nature, posing significant challenges for RL exploration. Additionally, the rewards can be configured as either Markovian or non-Markovian, making FlyCraft suitable for research on non-Markovian problems.</p>
 </li>
-<li><p><a class="reference external" href="https://github.com/RobertTLange/gymnax/">gymnax: Hardware Accelerated RL Environments</a></p>
-<p>RL Environments in JAX which allows for highly vectorised environments with support for a number of environments, Gym, MinAtari, bsuite and more.</p>
-</li>
 <li><p><a class="reference external" href="https://github.com/duburcqa/jiminy">gym-jiminy: Training Robots in Jiminy</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.0-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/duburcqa/jiminy" /></p>
 <p>gym-jiminy presents an extension of the initial Gym for robotics using <a class="reference external" href="https://github.com/duburcqa/jiminy">Jiminy</a>, an extremely fast and light-weight simulator for poly-articulated systems using Pinocchio for physics evaluation and Meshcat for web-based 3D rendering.</p>
 </li>
-<li><p><a class="reference external" href="https://github.com/utiasDSL/gym-pybullet-drones">gym-pybullet-drones: Environments for quadcopter control</a></p>
+<li><p><a class="reference external" href="https://github.com/learnsyslab/gym-pybullet-drones">gym-pybullet-drones: Environments for quadcopter control</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.2.2-blue" />
-<img alt="GitHub stars" src="https://img.shields.io/github/stars/JacopoPan/gym-pybullet-drones" /></p>
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/learnsyslab/gym-pybullet-drones" /></p>
 <p>A simple environment using <a class="reference external" href="https://github.com/bulletphysics/bullet3">PyBullet</a> to simulate the dynamics of a <a class="reference external" href="https://www.bitcraze.io/documentation/hardware/crazyflie_2_1/crazyflie_2_1-datasheet.pdf">Bitcraze Crazyflie 2.x</a> nanoquadrotor.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/JacopoPan/gymnasium-docker-ros2">gymnasium-docker-ros2: Gymnasium wrapping of Dockerized Gazebo/ROS2 simulation</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.2.2-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/JacopoPan/gymnasium-docker-ros2" /></p>
 <p>GDR2 shows how to wrap a multi-container Docker/Gazebo/ROS2 app into <a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium"><code class="docutils literal notranslate"><span class="pre">gymnasium</span></code></a> and train <a class="reference external" href="https://github.com/DLR-RM/stable-baselines3"><code class="docutils literal notranslate"><span class="pre">stable-baselines3</span></code></a>’s PPO, using <a class="reference external" href="https://github.com/zeromq/pyzmq"><code class="docutils literal notranslate"><span class="pre">pyzmq</span></code></a> for communication and <code class="docutils literal notranslate"><span class="pre">gz</span> <span class="pre">service</span></code> to synchronously step the <code class="docutils literal notranslate"><span class="pre">/clock</span></code></p>
+</li>
+<li><p><a class="reference external" href="https://github.com/isaac-sim/IsaacLab">Isaac Lab: GPU-accelerated robot learning on NVIDIA Isaac Sim</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-%3E%3D1.2.0-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/isaac-sim/IsaacLab" /></p>
+<p>A unified framework for robot learning built on <a class="reference external" href="https://developer.nvidia.com/isaac/sim">NVIDIA Isaac Sim</a>, the successor to the archived OmniIsaacGymEnvs and IsaacGymEnvs. It provides GPU-parallel Gymnasium environments for manipulation, locomotion and navigation tasks.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/gustavo-moura/itomori">Itomori: UAV Risk-aware Flight Environment</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.29.1-blue" />
@@ -669,9 +686,6 @@ goal-RL (<a class="reference external" href="https://robotics.farama.org/">Gymna
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v1.2.1-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/kuds/mesozoic-labs" /></p>
 <p>Mesozoic Labs is a reinforcement learning research project that trains robotic dinosaurs (Velociraptor, T-Rex, Brachiosaurus) to walk, run, and hunt using MuJoCo physics simulation, curriculum learning, and algorithms like PPO and SAC.</p>
-</li>
-<li><p><a class="reference external" href="https://github.com/isaac-sim/OmniIsaacGymEnvs">OmniIsaacGymEnvs: Gym environments for NVIDIA Omniverse Isaac</a></p>
-<p>Reinforcement Learning Environments for <a class="reference external" href="https://developer.nvidia.com/isaac/sim">Omniverse Isaac simulator</a>.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/qgallouedec/panda-gym/">panda-gym: Robotics environments using the PyBullet physics engine</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.26.3-blue" />
@@ -691,7 +705,7 @@ It is built on the <a class="reference external" href="https://github.com/bullet
 </li>
 <li><p><a class="reference external" href="https://github.com/PKU-Alignment/safety-gymnasium">Safety-Gymnasium: Ensuring safety in real-world RL scenarios</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.1-blue" />
-<img alt="GitHub stars" src="https://img.shields.io/github/stars/PKU-MARL/safety-gymnasium" /></p>
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/PKU-Alignment/safety-gymnasium" /></p>
 <p>Highly scalable and customizable Safe Reinforcement Learning library.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/ludwigstr/WireHarness-MultiAgent-RL">WireHarness-MultiAgent-RL: Centralized multi-robot wire handling in MuJoCo</a></p>
@@ -738,7 +752,12 @@ It is built on the <a class="reference external" href="https://github.com/bullet
 <li><p><a class="reference external" href="https://github.com/automl/DACBench">DACBench: a benchmark for Dynamic Algorithm Configuration</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.26.3-blue" />
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/automl/DACBench" /></p>
-<p>A benchmark library for <a class="reference external" href="https://www.automl.org/dynamic-algorithm-configuration/">Dynamic Algorithm Configuration</a>. Its focus is on reproducibility and comparability of different DAC methods as well as easy analysis of the optimization process.</p>
+<p>A benchmark library for <a class="reference external" href="https://arxiv.org/abs/2205.13881">Dynamic Algorithm Configuration</a>. Its focus is on reproducibility and comparability of different DAC methods as well as easy analysis of the optimization process.</p>
+</li>
+<li><p><a class="reference external" href="https://github.com/sail-sg/envpool">EnvPool: C++-based high-performance parallel environment execution</a></p>
+<p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-%3E%3D0.26-blue" />
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/sail-sg/envpool" /></p>
+<p>A highly parallel, C++-based vectorized execution engine for Atari, MuJoCo, classic control and other environments, with a Gymnasium-compatible API (<code class="docutils literal notranslate"><span class="pre">envpool.make(...,</span> <span class="pre">env_type=&quot;gymnasium&quot;)</span></code>).</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/elbecerrasoto/gym-cellular-automata">gym-cellular-automata: Cellular Automata environments</a></p>
 <p><img alt="Gymnasium version dependency" src="https://img.shields.io/badge/Gymnasium-v0.28.1-blue" />
@@ -755,6 +774,9 @@ It is built on the <a class="reference external" href="https://github.com/bullet
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/Daveonwave/gym4ReaL" /></p>
 <p>Gym4ReaL is a comprehensive suite of realistic environments designed to support the development and evaluation of RL algorithms that can operate in real-world scenarios.
 The suite includes a diverse set of tasks exposing RL algorithms to a variety of practical challenges, such as water management, energy management in microgrids, financial trading, and more.</p>
+</li>
+<li><p><a class="reference external" href="https://github.com/RobertTLange/gymnax/">gymnax: Hardware Accelerated RL Environments</a></p>
+<p>RL Environments in JAX which allows for highly vectorised environments with support for a number of environments, Gym, MinAtari, bsuite and more.</p>
 </li>
 <li><p><a class="reference external" href="https://github.com/hs-kempten/lineflow">LineFlow: Active control of production lines</a></p>
 <p><img alt="GitHub stars" src="https://img.shields.io/github/stars/hs-kempten/lineflow" /></p>
@@ -885,7 +907,7 @@ Many of these can be adapted to work with gymnasium (see <a class="reference ext
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Atari</div>
+                <div class="title">Atari (moved to the Arcade Learning Environment)</div>
                 
               </div>
             </a>
@@ -895,6 +917,7 @@ Many of these can be adapted to work with gymnasium (see <a class="reference ext
               <div class="copyright">
                 Copyright &#169; 2026 Farama Foundation
               </div>
+              <script defer src="../../_static/farama/copyright-year.js"></script>
               <!--
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -1041,184 +1064,11 @@ Many of these can be adapted to work with gymnasium (see <a class="reference ext
     <script src="../../_static/documentation_options.js?v=74824699"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../_static/scripts/celshast.js?v=a788a8c6"></script>
+    <script src="../../_static/scripts/celshast.js?v=87571037"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=ccdb6887"></script>
     
-    <script>
-
-      const createProjectsList = (projects, displayImages) => {
-        const ulElem = Object.assign(document.createElement('ul'),
-          {
-            className:'farama-header-menu-list',
-          }
-        )
-        for (let project of projects) {
-          const liElem = document.createElement("li");
-          const aElem = Object.assign(document.createElement("a"),
-            {
-              href: project.link
-            }
-          );
-          liElem.appendChild(aElem);
-          if (displayImages) {
-            const imgElem = Object.assign(document.createElement("img"),
-              {
-                src: project.image ? imagesBasepath + project.image : imagesBasepath + "/farama_black.svg",
-                alt: `${project.name} logo`,
-                className: "farama-black-logo-invert"
-              }
-            );
-            aElem.appendChild(imgElem);
-          }
-          aElem.appendChild(document.createTextNode(project.name));
-          ulElem.appendChild(liElem);
-        }
-        return ulElem;
-      }
-
-      // Create menu with Farama projects by using the API at farama.org/api/projects.json
-      const createCORSRequest = (method, url) => {
-        let xhr = new XMLHttpRequest();
-        xhr.responseType = 'json';
-
-        if ("withCredentials" in xhr) {
-          xhr.open(method, url, true);
-        } else if (typeof XDomainRequest != "undefined") {
-          // IE8 & IE9
-          xhr = new XDomainRequest();
-          xhr.open(method, url);
-        } else {
-          // CORS not supported.
-          xhr = null;
-        }
-        return xhr;
-      };
-
-      const url = 'https://farama.org/api/projects.json';
-      const imagesBasepath = "https://farama.org/assets/images"
-      const method = 'GET';
-      let xhr = createCORSRequest(method, url);
-
-      xhr.onload = () => {
-        const jsonResponse = xhr.response;
-        const sections = {
-          "Core Projects": [],
-          "Foundation": [
-            {
-              name: "About",
-              link: "https://farama.org/about"
-            },
-            {
-              name: "Standards",
-              link: "https://farama.org/project_standards",
-            },
-            {
-              name: "Donate",
-              link: "https://farama.org/donations"
-            }
-          ],
-          "Mature Projects": {
-            "Documentation": [],
-          },
-          "Incubating Projects": {
-            "Documentation": [],
-            "Repositories": [],
-          }
-        }
-
-        // Categorize projects
-        Object.keys(jsonResponse).forEach(key => {
-          projectJson = jsonResponse[key];
-          if (projectJson.website !== null) {
-            projectJson.link = projectJson.website;
-          } else {
-            projectJson.link = projectJson.github;
-          }
-          if (projectJson.type === "core") {
-            sections["Core Projects"].push(projectJson)
-          } else if (projectJson.type == "mature") {
-            if (projectJson.website !== null) {
-              sections["Mature Projects"]["Documentation"].push(projectJson)
-            }
-          } else {
-            if (projectJson.website !== null) {
-              sections["Incubating Projects"]["Documentation"].push(projectJson)
-            } else {
-              sections["Incubating Projects"]["Repositories"].push(projectJson)
-            }
-          }
-        })
-
-        const menuContainer = document.querySelector(".farama-header-menu__body");
-
-        const stackedColumnElem = Object.assign(
-          document.createElement('div'), {
-            style: 'display: flex; flex-direction: column;'
-          }
-        );
-        const stackedKeys = new Set(["Core Projects", "Foundation"]);
-
-        Object.keys(sections).forEach((key, i) => {
-          const sectionElem = Object.assign(
-            document.createElement('div'), {
-              className:'farama-header-menu__section',
-            }
-          )
-          sectionElem.appendChild(Object.assign(document.createElement('span'),
-            {
-              className:'farama-header-menu__section-title' ,
-              innerText: key
-            }
-          ))
-          // is not a list
-          if (sections[key].constructor !== Array) {
-            const subSections = sections[key];
-            const subSectionContainerElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsections-container',
-                  style: 'display: flex'
-                }
-            )
-            Object.keys(subSections).forEach((subKey, i) => {
-              const subSectionElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsection',
-                }
-              )
-              subSectionElem.appendChild(Object.assign(document.createElement('span'),
-                {
-                  className:'farama-header-menu__subsection-title' ,
-                  innerText: subKey
-                }
-              ))
-              const ulElem = createProjectsList(subSections[subKey], key !== 'Foundation');
-              subSectionElem.appendChild(ulElem);
-              subSectionContainerElem.appendChild(subSectionElem);
-            })
-            sectionElem.appendChild(subSectionContainerElem);
-          } else {
-            const projects = sections[key];
-            const ulElem = createProjectsList(projects, true);
-            sectionElem.appendChild(ulElem);
-          }
-          if (stackedKeys.has(key)) {
-            if (!stackedColumnElem.parentNode) {
-              menuContainer.appendChild(stackedColumnElem);
-            }
-            stackedColumnElem.appendChild(sectionElem);
-          } else {
-            menuContainer.appendChild(sectionElem);
-          }
-        });
-      }
-
-      xhr.onerror = function() {
-        console.error("Unable to load projects");
-      };
-
-      xhr.send();
-    </script>
+    <script defer src="https://farama.org/assets/docs/shared.js"></script>
 
     
     <script>

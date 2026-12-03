@@ -7,20 +7,21 @@
     <meta property="og:title" content="Gymnasium Documentation" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="A standard API for reinforcement learning and a diverse set of reference environments (formerly Gym)" />
-    <meta property="og:url" content="https://gymnasium.farama.org/environments/mujoco.html" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../../genindex/" /><link rel="search" title="Search" href="../../search/" /><link rel="next" title="Ant" href="ant/" /><link rel="prev" title="Frozen Lake" href="../toy_text/frozen_lake/" />
-        <link rel="canonical" href="https://gymnasium.farama.org/environments/mujoco.html" />
+    <meta property="og:url" content="https://gymnasium.farama.org/environments/mujoco/" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="shortcut icon" href="../../_static/favicon.png"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.1 -->
+<link rel="alternate" type="text/markdown" href="../mujoco.md" /><link rel="index" title="Index" href="../../genindex/" /><link rel="search" title="Search" href="../../search/" /><link rel="next" title="Ant" href="ant/" /><link rel="prev" title="Frozen Lake" href="../toy_text/frozen_lake/" />
+        <link rel="canonical" href="https://gymnasium.farama.org/environments/mujoco/" />
+
+    <link rel="shortcut icon" href="../../_static/favicon.svg"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.3 -->
         <title>MuJoCo - Gymnasium Documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast.css?v=9fbfb63d" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast.css?v=c1bb3f29" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=61a4c737" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast-extensions.css?v=42bfddca" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast-extensions.css?v=229a3378" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/copybutton.css?v=a6a596f6" />
     
     
@@ -245,6 +246,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../api/vector/">Vectorize</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Vectorize</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/wrappers/">Wrappers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../api/vector/autoreset/">Autoreset Mode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/async_vector_env/">AsyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/sync_vector_env/">SyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/utils/">Utility functions</a></li>
@@ -291,7 +293,7 @@
 <li class="toctree-l2"><a class="reference internal" href="walker2d/">Walker2D</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../atari/">Atari</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../atari/">Atari (moved to the Arcade Learning Environment)</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../third_party_environments/">External Environments</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
@@ -305,9 +307,6 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../tutorials/training_agents/">Training Agents</a><input class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><div class="visually-hidden">Toggle navigation of Training Agents</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/">Action Masking in the Taxi Environment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/#running-the-experiment">Running the Experiment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/#visualizing-results">Visualizing Results</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/action_masking_taxi/#results-analysis">Results Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/blackjack_q_learning/">Solving Blackjack with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/frozenlake_q_learning/">Solving Frozenlake with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../tutorials/training_agents/mujoco_reinforce/">Training using REINFORCE for Mujoco</a></li>
@@ -319,7 +318,7 @@
 <p class="caption" role="heading"><span class="caption-text">Development</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium">Github</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://arxiv.org/abs/2407.17032">Paper</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7ff1795e8527f6443371c3933bdb52b-Abstract-Datasets_and_Benchmarks_Track.html">Paper</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../gymnasium_release_notes/">Gymnasium Release Notes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../gym_release_notes/">Gym Release Notes</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/README.md">Contribute to the Docs</a></li>
@@ -520,14 +519,20 @@
 </div>
 
     <p>MuJoCo stands for Multi-Joint dynamics with Contact. It is a physics engine for facilitating research and development in robotics, biomechanics, graphics and animation, and other areas where fast and accurate simulation is needed.
-There is physical contact between the robots and their environment - and MuJoCo attempts at getting realistic physics simulations for the possible physical contact dynamics by aiming for physical accuracy and computational efficiency.</p>
+There is physical contact between the robots and their environment - and MuJoCo attempts at getting realistic physics simulations for the possible physical contact dynamics by aiming for physical accuracy and computational efficiency.
+MuJoCo was introduced by Todorov, Erez and Tassa in <a class="reference external" href="https://doi.org/10.1109/IROS.2012.6386109">“MuJoCo: A physics engine for model-based control”</a> (IROS 2012).</p>
 <p>The unique dependencies including the MuJoCo simulator for this set of environments can be installed via:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>gymnasium<span class="o">[</span>mujoco<span class="o">]</span>
 </pre></div>
 </div>
-<p>As of October 2021, DeepMind has acquired MuJoCo and has open-sourced it in 2022, making it free for everyone.
+<p>DeepMind acquired MuJoCo in October 2021 and open-sourced it in 2022, making it free for everyone.
 Using MuJoCo with Gymnasium requires the framework <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> be installed (this dependency is installed with the above command).
 Instructions for installing the MuJoCo engine can be found on their <a class="reference external" href="https://mujoco.org">website</a> and <a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub repository</a>.</p>
+<p>From version 4.0, <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> is split into three packages: <code class="docutils literal notranslate"><span class="pre">mujoco-core</span></code>, <code class="docutils literal notranslate"><span class="pre">mujoco-studio</span></code> and <code class="docutils literal notranslate"><span class="pre">mujoco</span></code>, which installs both. Upgrading an existing <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 3.x install with <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">-U</span> <span class="pre">mujoco</span></code> can leave a broken install, where <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">mujoco</span></code> fails because <code class="docutils literal notranslate"><span class="pre">mujoco-core</span></code> is missing or corrupted. To avoid this, uninstall the old package first:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>uninstall<span class="w"> </span>-y<span class="w"> </span>mujoco<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"gymnasium[mujoco]"</span>
+</pre></div>
+</div>
+<p>To repair an install that is already broken, run <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">--force-reinstall</span> <span class="pre">--no-deps</span> <span class="pre">mujoco</span> <span class="pre">mujoco-core</span> <span class="pre">mujoco-studio</span></code>.</p>
 <p>MuJoCo <code class="docutils literal notranslate"><span class="pre">v3</span></code> environments and older, which relied on the <code class="docutils literal notranslate"><span class="pre">mujoco-py</span></code> framework, were migrated to the <code class="docutils literal notranslate"><span class="pre">gymnasium-robotics</span></code> package starting with <code class="docutils literal notranslate"><span class="pre">gymnasium</span></code> v1.2. For information on using these older versions, please refer to the <code class="docutils literal notranslate"><span class="pre">gymnasium-robotics</span></code> documentation. The original <code class="docutils literal notranslate"><span class="pre">mujoco-py</span></code> framework can be found in its <a class="reference external" href="https://github.com/openai/mujoco-py/tree/master/mujoco_py">GitHub repository</a>.</p>
 <p>The dependencies for the old environment versions can be installed via:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>gymnasium_robotics<span class="o">[</span>mujoco-py<span class="o">]</span>
@@ -576,7 +581,7 @@ Instructions for installing the MuJoCo engine can be found on their <a class="re
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Swimmer</p></td>
-<td><p>3d robot with the goal of swimming</p></td>
+<td><p>2d robot with the goal of swimming</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Quadruped</strong></p></td>
 <td><p></p></td>
@@ -596,8 +601,9 @@ Instructions for installing the MuJoCo engine can be found on their <a class="re
 </tbody>
 </table>
 </div>
-<p>All of these environments are stochastic in terms of their initial state, with a Gaussian noise added to a fixed initial state in order to add stochasticity.
-The state spaces for MuJoCo environments in Gymnasium consist of two parts that are flattened and concatenated together: the position of the body part and joints (<code class="docutils literal notranslate"><span class="pre">mujoco.MjData.qpos</span></code>) and their corresponding velocity (<code class="docutils literal notranslate"><span class="pre">mujoco.MjData.qvel</span></code>) (more information in the <a class="reference external" href="https://mujoco.readthedocs.io/en/stable/computation/index.html#the-state">MuJoCo Physics State Documentation</a>).</p>
+<p>All of these environments are stochastic in terms of their initial state, with uniform or Gaussian noise (depending on the environment) added to a fixed initial state in order to add stochasticity.
+The observation spaces of most MuJoCo environments in Gymnasium are built from the positions of the body parts and joints (<code class="docutils literal notranslate"><span class="pre">mujoco.MjData.qpos</span></code>) and their corresponding velocities (<code class="docutils literal notranslate"><span class="pre">mujoco.MjData.qvel</span></code>), flattened and concatenated together (more information in the <a class="reference external" href="https://mujoco.readthedocs.io/en/stable/computation/index.html#the-state">MuJoCo Physics State Documentation</a>).
+Some positions (such as the x-coordinate of the torso) are excluded by default, and several environments transform these values (e.g. Reacher and InvertedDoublePendulum use the sine and cosine of joint angles) or add other quantities such as body positions, inertias and contact forces; see the “Observation Space” section of each environment.</p>
 <!--
 Often some of the first positional elements are omitted from the state space since the reward is calculated based on their values, leaving it up to the algorithm to infer these hidden values indirectly.
 -->
@@ -616,11 +622,11 @@ Often some of the first positional elements are omitted from the state space sin
 </thead>
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">v5</span></code></p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">mujoco=&gt;2.3.3</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">mujoco&gt;=2.3.3</span></code></p></td>
 <td><p>Recommended (most features, the least bugs)</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">v4</span></code></p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">mujoco=&gt;2.1.3</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">mujoco&gt;=2.1.3</span></code></p></td>
 <td><p>Maintained for reproducibility</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">v3</span></code></p></td>
@@ -640,17 +646,66 @@ Often some of the first positional elements are omitted from the state space sin
 <h3>Comparing training performance across versions<a class="headerlink" href="#comparing-training-performance-across-versions" title="Link to this heading">¶</a></h3>
 <p>The training performance of <code class="docutils literal notranslate"><span class="pre">v2</span></code> and <code class="docutils literal notranslate"><span class="pre">v3</span></code> is identical assuming the same/default arguments were used.</p>
 <p>The training performance of <code class="docutils literal notranslate"><span class="pre">v2</span></code>/<code class="docutils literal notranslate"><span class="pre">v3</span></code> and <code class="docutils literal notranslate"><span class="pre">v4</span></code> are not directly comparable because of the change to the newer simulator, but the results for not Ant and not Humanoids are comparable (for more information see <a class="reference external" href="https://github.com/openai/gym/pull/2595#issuecomment-1099152505">GitHub Comment #1</a> and <a class="reference external" href="https://github.com/openai/gym/pull/2762#issuecomment-1135362092">GitHub Comment #2</a>).</p>
-<p>The Training performance of <code class="docutils literal notranslate"><span class="pre">v4</span></code> and <code class="docutils literal notranslate"><span class="pre">v5</span></code> is different because of the many changes in the environments, but the Half Cheetah and Swimmer exhibits identical behaviour, Pusher and Swimmer are close (for more information see <a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/issues/821">GitHub Issue</a>).</p>
+<p>The Training performance of <code class="docutils literal notranslate"><span class="pre">v4</span></code> and <code class="docutils literal notranslate"><span class="pre">v5</span></code> is different because of the many changes in the environments, but the Half Cheetah and Swimmer exhibit identical behaviour, Pusher and Reacher are close (for more information see <a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/issues/821">GitHub Issue</a>).</p>
 </section>
 <section id="exact-reproducibility">
 <h3>Exact reproducibility<a class="headerlink" href="#exact-reproducibility" title="Link to this heading">¶</a></h3>
-<p>Note: The exact behavior of the MuJoCo simulator changes slightly between <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> versions due to floating point operation ordering (more information of their <a class="reference external" href="https://mujoco.readthedocs.io/en/stable/computation/index.html#reproducibility">Documentation</a>), if exact reproducibility is need besides using the <code class="docutils literal notranslate"><span class="pre">seed</span></code> for experiments the same simulator version should be used.</p>
+<p>Note: The exact behavior of the MuJoCo simulator changes slightly between <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> versions due to floating point operation ordering (more information of their <a class="reference external" href="https://mujoco.readthedocs.io/en/stable/computation/index.html#reproducibility">Documentation</a>), if exact reproducibility is needed besides using the <code class="docutils literal notranslate"><span class="pre">seed</span></code> for experiments the same simulator version should be used.</p>
+</section>
+<section id="changes-in-mujoco-4-0">
+<h3>Changes in <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 4.0<a class="headerlink" href="#changes-in-mujoco-4-0" title="Link to this heading">¶</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 4.0 changes the simulation results of some environments, even though the environment versions are unchanged. With the same seed and actions, <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 3.3.7 and 4.0.1 give these results:</p>
+<ul class="simple">
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">Ant</span></code>, <code class="docutils literal notranslate"><span class="pre">Humanoid</span></code> and <code class="docutils literal notranslate"><span class="pre">HumanoidStandup</span></code></strong>: observations differ from the first step. These environments combine the <code class="docutils literal notranslate"><span class="pre">RK4</span></code> integrator with a free root joint, and <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 4.0 made <code class="docutils literal notranslate"><span class="pre">RK4</span></code> more accurate for free and ball joint orientations. <code class="docutils literal notranslate"><span class="pre">Humanoid</span></code> and <code class="docutils literal notranslate"><span class="pre">HumanoidStandup</span></code> also use the <code class="docutils literal notranslate"><span class="pre">PGS</span></code> solver, which changed in <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 3.11 and 3.17. Training results for these environments are not directly comparable across <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> versions, so report the <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> version you used.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">HalfCheetah</span></code> and <code class="docutils literal notranslate"><span class="pre">Hopper</span></code></strong>: rounding-level differences that grow over long episodes, as described in <a class="reference internal" href="#numerical-sensitivity-of-long-horizon-trajectory-comparisons"><span class="xref myst">Numerical sensitivity of long-horizon trajectory comparisons</span></a>.</p></li>
+<li><p><strong>The other environments</strong>: identical within about <code class="docutils literal notranslate"><span class="pre">1e-12</span></code>.</p></li>
+</ul>
+<p>For more information, see the <a class="reference external" href="https://mujoco.readthedocs.io/en/stable/changelog.html">MuJoCo changelog</a>.</p>
+</section>
+<section id="numerical-sensitivity-of-long-horizon-trajectory-comparisons">
+<h3>Numerical sensitivity of long-horizon trajectory comparisons<a class="headerlink" href="#numerical-sensitivity-of-long-horizon-trajectory-comparisons" title="Link to this heading">¶</a></h3>
+<p>Some MuJoCo environments, notably <code class="docutils literal notranslate"><span class="pre">InvertedDoublePendulum</span></code> and other unstable-balance tasks, are chaotic: they exponentially amplify arbitrarily small numerical differences. Differences at the rounding level naturally arising from a different compute backend (CPU vs. MPS/CUDA), thread count, or <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> version can therefore grow until two step-by-step trajectories look completely different, even though the simulator dynamics are identical. As an illustration, with the same seed and an identical deterministic action sequence, nudging the tip pole angle of <code class="docutils literal notranslate"><span class="pre">InvertedDoublePendulum-v5</span></code> by <code class="docutils literal notranslate"><span class="pre">1e-9</span></code> after <code class="docutils literal notranslate"><span class="pre">reset</span></code> grows to a maximum absolute observation difference of ~7e-08 (roughly a 70-fold amplification) by the end of the 11-step episode — a rounding-level difference from a different backend will be amplified the same way.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">gymnasium</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gym</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="n">env</span> <span class="o">=</span> <span class="n">gym</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="s2">"InvertedDoublePendulum-v5"</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">rollout</span><span class="p">(</span><span class="n">nudge</span><span class="p">):</span>
+    <span class="n">obs</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">reset</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
+    <span class="n">env</span><span class="o">.</span><span class="n">action_space</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span>  <span class="c1"># both rollouts see the identical action sequence</span>
+    <span class="n">mujoco_env</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">unwrapped</span>
+    <span class="k">if</span> <span class="n">nudge</span><span class="p">:</span>  <span class="c1"># perturb the simulator state, not just the returned observation</span>
+        <span class="n">qpos</span> <span class="o">=</span> <span class="n">mujoco_env</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">qpos</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="n">qpos</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">+=</span> <span class="n">nudge</span>  <span class="c1"># the tip pole angle, an unstable direction</span>
+        <span class="n">mujoco_env</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="n">qpos</span><span class="p">,</span> <span class="n">mujoco_env</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">qvel</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+    <span class="n">trajectory</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">200</span><span class="p">):</span>  <span class="c1"># bounded horizon to keep the experiment cheap</span>
+        <span class="n">obs</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">terminated</span><span class="p">,</span> <span class="n">truncated</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">))</span>
+        <span class="n">trajectory</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">obs</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">terminated</span> <span class="ow">or</span> <span class="n">truncated</span><span class="p">:</span>
+            <span class="k">break</span>
+    <span class="k">return</span> <span class="n">trajectory</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">rollout</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">rollout</span><span class="p">(</span><span class="mf">1e-9</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">y</span><span class="p">)</span><span class="o">.</span><span class="n">max</span><span class="p">()</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)))</span>
+<span class="c1"># 11 11 6.8e-08</span>
+</pre></div>
+</div>
+<p>Practical advice:</p>
+<ul class="simple">
+<li><p><strong>Do not hand-pick a tolerance.</strong> Instead, measure how much the environment amplifies rounding noise on its own: run the same environment twice on the same machine from the same seed, nudge the initial state by the smallest float step, and record the step-by-step difference between the two trajectories. That divergence curve tells you the window and tolerance within which a cross-backend (CPU vs. MPS/CUDA) difference is indistinguishable from noise the system already has against itself.</p></li>
+<li><p><strong>Short horizons compare directly; long horizons do not.</strong> For regression or cross-version comparisons, first-step or short-horizon trajectory comparisons capture implementation differences before chaotic amplification dominates.</p></li>
+<li><p><strong>For long horizons, compare aggregate statistics</strong> such as seed-matched success rates or episode returns over many episodes. These are insensitive to the exact floating-point path taken within an episode.</p></li>
+</ul>
 </section>
 </section>
 <section id="rendering-arguments">
 <h2>Rendering Arguments<a class="headerlink" href="#rendering-arguments" title="Link to this heading">¶</a></h2>
 <p>All of the MuJoCo Environments besides the general Gymnasium arguments, and environment specific arguments they also take the following arguments for configuring the renderer:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">env</span> <span class="o">=</span> <span class="n">gymnasium</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="s2">"Ant-v5"</span><span class="p">,</span> <span class="n">render_mode</span><span class="o">=</span><span class="s2">"rgb_array"</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">1280</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">720</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">gymnasium</span>
+
+<span class="n">env</span> <span class="o">=</span> <span class="n">gymnasium</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="s2">"Ant-v5"</span><span class="p">,</span> <span class="n">render_mode</span><span class="o">=</span><span class="s2">"rgb_array"</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">1280</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">720</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -699,8 +754,8 @@ Often some of the first positional elements are omitted from the state space sin
 <td><p>Max number of geometrical objects to render (useful for 3rd-party environments)</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">visual_options</span></code></p></td>
-<td><p><strong>Dict[int, bool]</strong></p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">{}</span></code></p></td>
+<td><p><strong>dict[int, bool] | None</strong></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td><p>A dictionary with <a class="reference external" href="https://mujoco.readthedocs.io/en/stable/overview.html#mjvisual">mjVisual</a> flags and value pairs, example <code class="docutils literal notranslate"><span class="pre">{mujoco.mjtVisFlag.mjVIS_CONTACTPOINT:</span> <span class="pre">True,</span> <span class="pre">mujoco.mjtVisFlag.mjVIS_CONTACTFORCE:</span> <span class="pre">True}</span></code> (show contact points and forces).</p></td>
 </tr>
 </tbody>
@@ -708,7 +763,7 @@ Often some of the first positional elements are omitted from the state space sin
 </div>
 <section id="rendering-backend">
 <h3>Rendering Backend<a class="headerlink" href="#rendering-backend" title="Link to this heading">¶</a></h3>
-<p>The MuJoCo simulator renders images with OpenGL and can use 3 different back ends “glfw” (default), “egl”, “omesa”, which can be selected by setting an <a class="reference external" href="https://en.wikipedia.org/wiki/Environment_variable">environment variable</a>.</p>
+<p>The MuJoCo simulator renders images with OpenGL and can use 3 different back ends “glfw” (default), “egl”, “osmesa”, which can be selected by setting an <a class="reference external" href="https://en.wikipedia.org/wiki/Environment_variable">environment variable</a>.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -755,6 +810,7 @@ For more complex locomotion robot environments you can use third party models wi
               <div class="copyright">
                 Copyright &#169; 2026 Farama Foundation
               </div>
+              <script defer src="../../_static/farama/copyright-year.js"></script>
               <!--
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -793,6 +849,8 @@ For more complex locomotion robot environments you can use third party models wi
 <li><a class="reference internal" href="#versions">Versions</a><ul>
 <li><a class="reference internal" href="#comparing-training-performance-across-versions">Comparing training performance across versions</a></li>
 <li><a class="reference internal" href="#exact-reproducibility">Exact reproducibility</a></li>
+<li><a class="reference internal" href="#changes-in-mujoco-4-0">Changes in <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 4.0</a></li>
+<li><a class="reference internal" href="#numerical-sensitivity-of-long-horizon-trajectory-comparisons">Numerical sensitivity of long-horizon trajectory comparisons</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#rendering-arguments">Rendering Arguments</a><ul>
@@ -888,186 +946,13 @@ For more complex locomotion robot environments you can use third party models wi
     <script src="../../_static/documentation_options.js?v=74824699"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../_static/scripts/celshast.js?v=a788a8c6"></script>
+    <script src="../../_static/scripts/celshast.js?v=87571037"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=ccdb6887"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     
-    <script>
-
-      const createProjectsList = (projects, displayImages) => {
-        const ulElem = Object.assign(document.createElement('ul'),
-          {
-            className:'farama-header-menu-list',
-          }
-        )
-        for (let project of projects) {
-          const liElem = document.createElement("li");
-          const aElem = Object.assign(document.createElement("a"),
-            {
-              href: project.link
-            }
-          );
-          liElem.appendChild(aElem);
-          if (displayImages) {
-            const imgElem = Object.assign(document.createElement("img"),
-              {
-                src: project.image ? imagesBasepath + project.image : imagesBasepath + "/farama_black.svg",
-                alt: `${project.name} logo`,
-                className: "farama-black-logo-invert"
-              }
-            );
-            aElem.appendChild(imgElem);
-          }
-          aElem.appendChild(document.createTextNode(project.name));
-          ulElem.appendChild(liElem);
-        }
-        return ulElem;
-      }
-
-      // Create menu with Farama projects by using the API at farama.org/api/projects.json
-      const createCORSRequest = (method, url) => {
-        let xhr = new XMLHttpRequest();
-        xhr.responseType = 'json';
-
-        if ("withCredentials" in xhr) {
-          xhr.open(method, url, true);
-        } else if (typeof XDomainRequest != "undefined") {
-          // IE8 & IE9
-          xhr = new XDomainRequest();
-          xhr.open(method, url);
-        } else {
-          // CORS not supported.
-          xhr = null;
-        }
-        return xhr;
-      };
-
-      const url = 'https://farama.org/api/projects.json';
-      const imagesBasepath = "https://farama.org/assets/images"
-      const method = 'GET';
-      let xhr = createCORSRequest(method, url);
-
-      xhr.onload = () => {
-        const jsonResponse = xhr.response;
-        const sections = {
-          "Core Projects": [],
-          "Foundation": [
-            {
-              name: "About",
-              link: "https://farama.org/about"
-            },
-            {
-              name: "Standards",
-              link: "https://farama.org/project_standards",
-            },
-            {
-              name: "Donate",
-              link: "https://farama.org/donations"
-            }
-          ],
-          "Mature Projects": {
-            "Documentation": [],
-          },
-          "Incubating Projects": {
-            "Documentation": [],
-            "Repositories": [],
-          }
-        }
-
-        // Categorize projects
-        Object.keys(jsonResponse).forEach(key => {
-          projectJson = jsonResponse[key];
-          if (projectJson.website !== null) {
-            projectJson.link = projectJson.website;
-          } else {
-            projectJson.link = projectJson.github;
-          }
-          if (projectJson.type === "core") {
-            sections["Core Projects"].push(projectJson)
-          } else if (projectJson.type == "mature") {
-            if (projectJson.website !== null) {
-              sections["Mature Projects"]["Documentation"].push(projectJson)
-            }
-          } else {
-            if (projectJson.website !== null) {
-              sections["Incubating Projects"]["Documentation"].push(projectJson)
-            } else {
-              sections["Incubating Projects"]["Repositories"].push(projectJson)
-            }
-          }
-        })
-
-        const menuContainer = document.querySelector(".farama-header-menu__body");
-
-        const stackedColumnElem = Object.assign(
-          document.createElement('div'), {
-            style: 'display: flex; flex-direction: column;'
-          }
-        );
-        const stackedKeys = new Set(["Core Projects", "Foundation"]);
-
-        Object.keys(sections).forEach((key, i) => {
-          const sectionElem = Object.assign(
-            document.createElement('div'), {
-              className:'farama-header-menu__section',
-            }
-          )
-          sectionElem.appendChild(Object.assign(document.createElement('span'),
-            {
-              className:'farama-header-menu__section-title' ,
-              innerText: key
-            }
-          ))
-          // is not a list
-          if (sections[key].constructor !== Array) {
-            const subSections = sections[key];
-            const subSectionContainerElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsections-container',
-                  style: 'display: flex'
-                }
-            )
-            Object.keys(subSections).forEach((subKey, i) => {
-              const subSectionElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsection',
-                }
-              )
-              subSectionElem.appendChild(Object.assign(document.createElement('span'),
-                {
-                  className:'farama-header-menu__subsection-title' ,
-                  innerText: subKey
-                }
-              ))
-              const ulElem = createProjectsList(subSections[subKey], key !== 'Foundation');
-              subSectionElem.appendChild(ulElem);
-              subSectionContainerElem.appendChild(subSectionElem);
-            })
-            sectionElem.appendChild(subSectionContainerElem);
-          } else {
-            const projects = sections[key];
-            const ulElem = createProjectsList(projects, true);
-            sectionElem.appendChild(ulElem);
-          }
-          if (stackedKeys.has(key)) {
-            if (!stackedColumnElem.parentNode) {
-              menuContainer.appendChild(stackedColumnElem);
-            }
-            stackedColumnElem.appendChild(sectionElem);
-          } else {
-            menuContainer.appendChild(sectionElem);
-          }
-        });
-      }
-
-      xhr.onerror = function() {
-        console.error("Unable to load projects");
-      };
-
-      xhr.send();
-    </script>
+    <script defer src="https://farama.org/assets/docs/shared.js"></script>
 
     
     <script>

@@ -7,20 +7,21 @@
     <meta property="og:title" content="Gymnasium Documentation" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="A standard API for reinforcement learning and a diverse set of reference environments (formerly Gym)" />
-    <meta property="og:url" content="https://gymnasium.farama.org/api/vector/async_vector_env.html" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../../../genindex/" /><link rel="search" title="Search" href="../../../search/" /><link rel="next" title="SyncVectorEnv" href="../sync_vector_env/" /><link rel="prev" title="Wrappers" href="../wrappers/" />
-        <link rel="canonical" href="https://gymnasium.farama.org/api/vector/async_vector_env.html" />
+    <meta property="og:url" content="https://gymnasium.farama.org/api/vector/async_vector_env/" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="shortcut icon" href="../../../_static/favicon.png"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.1 -->
+<link rel="alternate" type="text/markdown" href="../async_vector_env.md" /><link rel="index" title="Index" href="../../../genindex/" /><link rel="search" title="Search" href="../../../search/" /><link rel="next" title="SyncVectorEnv" href="../sync_vector_env/" /><link rel="prev" title="Autoreset Mode" href="../autoreset/" />
+        <link rel="canonical" href="https://gymnasium.farama.org/api/vector/async_vector_env/" />
+
+    <link rel="shortcut icon" href="../../../_static/favicon.svg"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.3 -->
         <title>AsyncVectorEnv - Gymnasium Documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/celshast.css?v=9fbfb63d" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/celshast.css?v=c1bb3f29" />
     <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery.css?v=61a4c737" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/celshast-extensions.css?v=42bfddca" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/celshast-extensions.css?v=229a3378" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/copybutton.css?v=a6a596f6" />
     
     
@@ -245,6 +246,7 @@
 </li>
 <li class="toctree-l1 current has-children"><a class="reference internal" href="../">Vectorize</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Vectorize</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="../wrappers/">Wrappers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../autoreset/">Autoreset Mode</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">AsyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../sync_vector_env/">SyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../utils/">Utility functions</a></li>
@@ -291,7 +293,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../environments/mujoco/walker2d/">Walker2D</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../environments/atari/">Atari</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../environments/atari/">Atari (moved to the Arcade Learning Environment)</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../environments/third_party_environments/">External Environments</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
@@ -305,9 +307,6 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../tutorials/training_agents/">Training Agents</a><input class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><div class="visually-hidden">Toggle navigation of Training Agents</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/action_masking_taxi/">Action Masking in the Taxi Environment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/action_masking_taxi/#running-the-experiment">Running the Experiment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/action_masking_taxi/#visualizing-results">Visualizing Results</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/action_masking_taxi/#results-analysis">Results Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/blackjack_q_learning/">Solving Blackjack with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/frozenlake_q_learning/">Solving Frozenlake with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../tutorials/training_agents/mujoco_reinforce/">Training using REINFORCE for Mujoco</a></li>
@@ -319,7 +318,7 @@
 <p class="caption" role="heading"><span class="caption-text">Development</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium">Github</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://arxiv.org/abs/2407.17032">Paper</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7ff1795e8527f6443371c3933bdb52b-Abstract-Datasets_and_Benchmarks_Track.html">Paper</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../gymnasium_release_notes/">Gymnasium Release Notes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../gym_release_notes/">Gym Release Notes</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/README.md">Contribute to the Docs</a></li>
@@ -383,7 +382,7 @@
 <h1>AsyncVectorEnv<a class="headerlink" href="#asyncvectorenv" title="Link to this heading">¶</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gymnasium.vector.</span></span><span class="sig-name descname"><span class="pre">AsyncVectorEnv</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">env_fns</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="../../env/#gymnasium.Env" title="gymnasium.core.Env"><span class="pre">Env</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shared_memory</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">copy</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">daemon</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">worker</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="../../env/#gymnasium.Env" title="gymnasium.core.Env"><span class="pre">Env</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Connection</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Connection</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bool</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Queue</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">observation_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="../../spaces/#gymnasium.spaces.Space" title="gymnasium.spaces.space.Space"><span class="pre">Space</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'same'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">autoreset_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">AutoresetMode</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">AutoresetMode.NEXT_STEP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_concurrency</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv" title="Link to this definition">¶</a></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gymnasium.vector.</span></span><span class="sig-name descname"><span class="pre">AsyncVectorEnv</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">env_fns</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="../../env/#gymnasium.Env" title="gymnasium.core.Env"><span class="pre">Env</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shared_memory</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">copy</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">daemon</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">worker</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="../../env/#gymnasium.Env" title="gymnasium.core.Env"><span class="pre">Env</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Connection</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Connection</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bool</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Queue</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">observation_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="../../spaces/#gymnasium.spaces.Space" title="gymnasium.spaces.space.Space"><span class="pre">Space</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'same'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">autoreset_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="../autoreset/#gymnasium.vector.AutoresetMode" title="gymnasium.vector.vector_env.AutoresetMode"><span class="pre">AutoresetMode</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">AutoresetMode.NEXT_STEP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_concurrency</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv" title="Link to this definition">¶</a></dt>
 <dd><p>Vectorized environment that runs multiple environments in parallel.</p>
 <p>It uses <code class="docutils literal notranslate"><span class="pre">multiprocessing</span></code> processes, and pipes for communication.</p>
 <p class="rubric">Example</p>
@@ -436,7 +435,9 @@ Can be useful to override some inner vector env logic, for instance, how resets 
 ‘different’ defines that there can be multiple observation spaces with different parameters though requires the same shape and dtype,
 warning, may raise unexpected errors. Passing a <code class="docutils literal notranslate"><span class="pre">Tuple[Space,</span> <span class="pre">Space]</span></code> object allows defining a custom <code class="docutils literal notranslate"><span class="pre">single_observation_space</span></code> and
 <code class="docutils literal notranslate"><span class="pre">observation_space</span></code>, warning, may raise unexpected errors.</p></li>
-<li><p><strong>autoreset_mode</strong> – The Autoreset Mode used, see <a class="reference external" href="https://farama.org/Vector-Autoreset-Mode">https://farama.org/Vector-Autoreset-Mode</a> for more information.</p></li>
+<li><p><strong>autoreset_mode</strong> – When sub-environments are reset after their episode ends, either an <a class="reference internal" href="../autoreset/#gymnasium.vector.AutoresetMode" title="gymnasium.vector.AutoresetMode"><code class="xref py py-class docutils literal notranslate"><span class="pre">AutoresetMode</span></code></a>
+or its string value (<code class="docutils literal notranslate"><span class="pre">&quot;NextStep&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;SameStep&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;Disabled&quot;</span></code>), recorded in <code class="docutils literal notranslate"><span class="pre">metadata[&quot;autoreset_mode&quot;]</span></code>.
+See <a class="reference external" href="https://gymnasium.farama.org/main/api/vector/autoreset/">https://gymnasium.farama.org/main/api/vector/autoreset/</a> for more information.</p></li>
 <li><p><strong>max_concurrency</strong> – The maximum number of environments that can be executing (i.e. in <code class="docutils literal notranslate"><span class="pre">reset</span></code> or <code class="docutils literal notranslate"><span class="pre">step</span></code>)
 at any one time. If <code class="docutils literal notranslate"><span class="pre">None</span></code> (default), no limit is applied and all environments are executed in
 parallel. When set, a shared semaphore limits how many worker processes can run an environment call
@@ -473,7 +474,8 @@ from the code for <code class="docutils literal notranslate"><span class="pre">_
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>seed</strong> – The environment reset seeds</p></li>
-<li><p><strong>options</strong> – If to return the options</p></li>
+<li><p><strong>options</strong> – Option information used for each sub-environment, <code class="docutils literal notranslate"><span class="pre">options[&quot;reset_mask&quot;]</span></code>, a boolean array of shape <code class="docutils literal notranslate"><span class="pre">(num_envs,)</span></code>,
+resets only the masked sub-environments, as needed for <code class="docutils literal notranslate"><span class="pre">AutoresetMode.DISABLED</span></code>.</p></li>
 </ul>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
@@ -567,7 +569,7 @@ environment, otherwise a single value is set for all environments.</p></li>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
 <dd class="field-even"><ul class="simple">
 <li><p><strong>ValueError</strong> – Values must be a list or tuple with length equal to the number of environments.</p></li>
-<li><p><strong>AlreadyPendingCallError</strong> – Calling <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.set_attr" title="gymnasium.vector.AsyncVectorEnv.set_attr"><code class="xref py py-meth docutils literal notranslate"><span class="pre">set_attr()</span></code></a> while waiting for a pending call to complete.</p></li>
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.AlreadyPendingCallError" title="gymnasium.error.AlreadyPendingCallError"><strong>AlreadyPendingCallError</strong></a> – Calling <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.set_attr" title="gymnasium.vector.AsyncVectorEnv.set_attr"><code class="xref py py-meth docutils literal notranslate"><span class="pre">set_attr()</span></code></a> while waiting for a pending call to complete.</p></li>
 </ul>
 </dd>
 </dl>
@@ -575,8 +577,140 @@ environment, otherwise a single value is set for all environments.</p></li>
 
 </dd></dl>
 
+<section id="asynchronous-methods">
+<h2>Asynchronous methods<a class="headerlink" href="#asynchronous-methods" title="Link to this heading">¶</a></h2>
+<p><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset" title="gymnasium.vector.AsyncVectorEnv.reset"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset()</span></code></a>, <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step" title="gymnasium.vector.AsyncVectorEnv.step"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step()</span></code></a> and <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.call" title="gymnasium.vector.AsyncVectorEnv.call"><code class="xref py py-meth docutils literal notranslate"><span class="pre">call()</span></code></a> are each implemented as a pair of methods: an <code class="docutils literal notranslate"><span class="pre">_async</span></code> method that sends the command to the worker processes and returns immediately, and a <code class="docutils literal notranslate"><span class="pre">_wait</span></code> method that blocks until the results are returned. These can be used directly to run other code while the sub-environments step.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.reset_async">
+<span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">reset_async</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv.reset_async"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.reset_async" title="Link to this definition">¶</a></dt>
+<dd><p>Send calls to the <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset" title="gymnasium.vector.AsyncVectorEnv.reset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reset</span></code></a> methods of the sub-environments.</p>
+<p>To get the results of these calls, you may invoke <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_wait" title="gymnasium.vector.AsyncVectorEnv.reset_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_wait()</span></code></a>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>seed</strong> – List of seeds for each environment</p></li>
+<li><p><strong>options</strong> – Option information used for each sub-environment, <code class="docutils literal notranslate"><span class="pre">options[&quot;reset_mask&quot;]</span></code>, a boolean array of shape <code class="docutils literal notranslate"><span class="pre">(num_envs,)</span></code>,
+resets only the masked sub-environments, as needed for <code class="docutils literal notranslate"><span class="pre">AutoresetMode.DISABLED</span></code>.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.ClosedEnvironmentError" title="gymnasium.error.ClosedEnvironmentError"><strong>ClosedEnvironmentError</strong></a> – If the environment was closed (if <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.close" title="gymnasium.vector.AsyncVectorEnv.close"><code class="xref py py-meth docutils literal notranslate"><span class="pre">close()</span></code></a> was previously called).</p></li>
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.AlreadyPendingCallError" title="gymnasium.error.AlreadyPendingCallError"><strong>AlreadyPendingCallError</strong></a> – If the environment is already waiting for a pending call to another
+    method (e.g. <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_async" title="gymnasium.vector.AsyncVectorEnv.step_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_async()</span></code></a>). This can be caused by two consecutive
+    calls to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_async" title="gymnasium.vector.AsyncVectorEnv.reset_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_async()</span></code></a>, with no call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_wait" title="gymnasium.vector.AsyncVectorEnv.reset_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_wait()</span></code></a> in between.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.reset_wait">
+<span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">reset_wait</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">ObsType</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv.reset_wait"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.reset_wait" title="Link to this definition">¶</a></dt>
+<dd><p>Waits for the calls triggered by <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_async" title="gymnasium.vector.AsyncVectorEnv.reset_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_async()</span></code></a> to finish and returns the results.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>timeout</strong> – Number of seconds before the call to <code class="docutils literal notranslate"><span class="pre">reset_wait</span></code> times out. If <cite>None</cite>, the call to <code class="docutils literal notranslate"><span class="pre">reset_wait</span></code> never times out.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>A tuple of batched observations and list of dictionaries</strong></p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.ClosedEnvironmentError" title="gymnasium.error.ClosedEnvironmentError"><strong>ClosedEnvironmentError</strong></a> – If the environment was closed (if <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.close" title="gymnasium.vector.AsyncVectorEnv.close"><code class="xref py py-meth docutils literal notranslate"><span class="pre">close()</span></code></a> was previously called).</p></li>
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.NoAsyncCallError" title="gymnasium.error.NoAsyncCallError"><strong>NoAsyncCallError</strong></a> – If <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_wait" title="gymnasium.vector.AsyncVectorEnv.reset_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_wait()</span></code></a> was called without any prior call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_async" title="gymnasium.vector.AsyncVectorEnv.reset_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_async()</span></code></a>.</p></li>
+<li><p><strong>TimeoutError</strong> – If <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_wait" title="gymnasium.vector.AsyncVectorEnv.reset_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_wait()</span></code></a> timed out.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.step_async">
+<span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">step_async</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actions</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">ActType</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv.step_async"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.step_async" title="Link to this definition">¶</a></dt>
+<dd><p>Send the calls to <code class="xref py py-meth docutils literal notranslate"><span class="pre">Env.step()</span></code> to each sub-environment.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>actions</strong> – Batch of actions. element of <a class="reference internal" href="../#gymnasium.vector.VectorEnv.action_space" title="gymnasium.vector.VectorEnv.action_space"><code class="xref py py-attr docutils literal notranslate"><span class="pre">VectorEnv.action_space</span></code></a></p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.ClosedEnvironmentError" title="gymnasium.error.ClosedEnvironmentError"><strong>ClosedEnvironmentError</strong></a> – If the environment was closed (if <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.close" title="gymnasium.vector.AsyncVectorEnv.close"><code class="xref py py-meth docutils literal notranslate"><span class="pre">close()</span></code></a> was previously called).</p></li>
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.AlreadyPendingCallError" title="gymnasium.error.AlreadyPendingCallError"><strong>AlreadyPendingCallError</strong></a> – If the environment is already waiting for a pending call to another
+    method (e.g. <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_async" title="gymnasium.vector.AsyncVectorEnv.reset_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reset_async()</span></code></a>). This can be caused by two consecutive
+    calls to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_async" title="gymnasium.vector.AsyncVectorEnv.step_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_async()</span></code></a>, with no call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> in
+    between.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.step_wait">
+<span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">step_wait</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">ObsType</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float64</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">bool</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">bool</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv.step_wait"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="Link to this definition">¶</a></dt>
+<dd><p>Wait for the calls to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step" title="gymnasium.vector.AsyncVectorEnv.step"><code class="xref py py-obj docutils literal notranslate"><span class="pre">step</span></code></a> in each sub-environment to finish.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>timeout</strong> – Number of seconds before the call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> times out. If <code class="docutils literal notranslate"><span class="pre">None</span></code>, the call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> never times out.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>The batched environment step information,</strong> (<em>obs, reward, terminated, truncated, info</em>)</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.ClosedEnvironmentError" title="gymnasium.error.ClosedEnvironmentError"><strong>ClosedEnvironmentError</strong></a> – If the environment was closed (if <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.close" title="gymnasium.vector.AsyncVectorEnv.close"><code class="xref py py-meth docutils literal notranslate"><span class="pre">close()</span></code></a> was previously called).</p></li>
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.NoAsyncCallError" title="gymnasium.error.NoAsyncCallError"><strong>NoAsyncCallError</strong></a> – If <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> was called without any prior call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_async" title="gymnasium.vector.AsyncVectorEnv.step_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_async()</span></code></a>.</p></li>
+<li><p><strong>TimeoutError</strong> – If <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> timed out.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.call_async">
+<span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">call_async</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv.call_async"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.call_async" title="Link to this definition">¶</a></dt>
+<dd><p>Calls the method with name asynchronously and apply args and kwargs to the method.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> – Name of the method or property to call.</p></li>
+<li><p><strong>*args</strong> – Arguments to apply to the method call.</p></li>
+<li><p><strong>**kwargs</strong> – Keyword arguments to apply to the method call.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.ClosedEnvironmentError" title="gymnasium.error.ClosedEnvironmentError"><strong>ClosedEnvironmentError</strong></a> – If the environment was closed (if <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.close" title="gymnasium.vector.AsyncVectorEnv.close"><code class="xref py py-meth docutils literal notranslate"><span class="pre">close()</span></code></a> was previously called).</p></li>
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.AlreadyPendingCallError" title="gymnasium.error.AlreadyPendingCallError"><strong>AlreadyPendingCallError</strong></a> – Calling <cite>call_async</cite> while waiting for a pending call to complete</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.call_wait">
+<span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">call_wait</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">Any</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../../_modules/gymnasium/vector/async_vector_env/#AsyncVectorEnv.call_wait"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.call_wait" title="Link to this definition">¶</a></dt>
+<dd><p>Calls all parent pipes and waits for the results.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>timeout</strong> – Number of seconds before the call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> times out.
+If <code class="docutils literal notranslate"><span class="pre">None</span></code> (default), the call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait" title="gymnasium.vector.AsyncVectorEnv.step_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">step_wait()</span></code></a> never times out.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>List of the results of the individual calls to the method or property for each environment.</strong></p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><a class="reference internal" href="../../utils/#gymnasium.error.NoAsyncCallError" title="gymnasium.error.NoAsyncCallError"><strong>NoAsyncCallError</strong></a> – Calling <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.call_wait" title="gymnasium.vector.AsyncVectorEnv.call_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">call_wait()</span></code></a> without any prior call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.call_async" title="gymnasium.vector.AsyncVectorEnv.call_async"><code class="xref py py-meth docutils literal notranslate"><span class="pre">call_async()</span></code></a>.</p></li>
+<li><p><strong>TimeoutError</strong> – The call to <a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.call_wait" title="gymnasium.vector.AsyncVectorEnv.call_wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">call_wait()</span></code></a> has timed out after timeout second(s).</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</section>
 <section id="additional-methods">
-<h2>Additional Methods<a class="headerlink" href="#additional-methods" title="Link to this heading">¶</a></h2>
+<h2>Additional methods<a class="headerlink" href="#additional-methods" title="Link to this heading">¶</a></h2>
 <dl class="py property">
 <dt class="sig sig-object py" id="gymnasium.vector.AsyncVectorEnv.np_random">
 <em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">AsyncVectorEnv.</span></span><span class="sig-name descname"><span class="pre">np_random</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">Generator</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></em><a class="headerlink" href="#gymnasium.vector.AsyncVectorEnv.np_random" title="Link to this definition">¶</a></dt>
@@ -608,7 +742,7 @@ environment, otherwise a single value is set for all environments.</p></li>
                 <use href="#svg-arrow-right"></use>
               </svg>
             </a>
-            <a class="prev-page" href="../wrappers/">
+            <a class="prev-page" href="../autoreset/">
               <svg class="furo-related-icon">
                 <use href="#svg-arrow-right"></use>
               </svg>
@@ -617,7 +751,7 @@ environment, otherwise a single value is set for all environments.</p></li>
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Wrappers</div>
+                <div class="title">Autoreset Mode</div>
                 
               </div>
             </a>
@@ -627,6 +761,7 @@ environment, otherwise a single value is set for all environments.</p></li>
               <div class="copyright">
                 Copyright &#169; 2026 Farama Foundation
               </div>
+              <script defer src="../../../_static/farama/copyright-year.js"></script>
               <!--
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -671,7 +806,16 @@ environment, otherwise a single value is set for all environments.</p></li>
 <li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.set_attr"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.set_attr()</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#additional-methods">Additional Methods</a><ul>
+<li><a class="reference internal" href="#asynchronous-methods">Asynchronous methods</a><ul>
+<li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_async"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.reset_async()</span></code></a></li>
+<li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.reset_wait"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.reset_wait()</span></code></a></li>
+<li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_async"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.step_async()</span></code></a></li>
+<li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.step_wait"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.step_wait()</span></code></a></li>
+<li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.call_async"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.call_async()</span></code></a></li>
+<li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.call_wait"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.call_wait()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#additional-methods">Additional methods</a><ul>
 <li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.np_random"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.np_random</span></code></a></li>
 <li><a class="reference internal" href="#gymnasium.vector.AsyncVectorEnv.np_random_seed"><code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv.np_random_seed</span></code></a></li>
 </ul>
@@ -765,184 +909,11 @@ environment, otherwise a single value is set for all environments.</p></li>
     <script src="../../../_static/documentation_options.js?v=74824699"></script>
     <script src="../../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../../_static/scripts/celshast.js?v=a788a8c6"></script>
+    <script src="../../../_static/scripts/celshast.js?v=87571037"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../../_static/copybutton.js?v=ccdb6887"></script>
     
-    <script>
-
-      const createProjectsList = (projects, displayImages) => {
-        const ulElem = Object.assign(document.createElement('ul'),
-          {
-            className:'farama-header-menu-list',
-          }
-        )
-        for (let project of projects) {
-          const liElem = document.createElement("li");
-          const aElem = Object.assign(document.createElement("a"),
-            {
-              href: project.link
-            }
-          );
-          liElem.appendChild(aElem);
-          if (displayImages) {
-            const imgElem = Object.assign(document.createElement("img"),
-              {
-                src: project.image ? imagesBasepath + project.image : imagesBasepath + "/farama_black.svg",
-                alt: `${project.name} logo`,
-                className: "farama-black-logo-invert"
-              }
-            );
-            aElem.appendChild(imgElem);
-          }
-          aElem.appendChild(document.createTextNode(project.name));
-          ulElem.appendChild(liElem);
-        }
-        return ulElem;
-      }
-
-      // Create menu with Farama projects by using the API at farama.org/api/projects.json
-      const createCORSRequest = (method, url) => {
-        let xhr = new XMLHttpRequest();
-        xhr.responseType = 'json';
-
-        if ("withCredentials" in xhr) {
-          xhr.open(method, url, true);
-        } else if (typeof XDomainRequest != "undefined") {
-          // IE8 & IE9
-          xhr = new XDomainRequest();
-          xhr.open(method, url);
-        } else {
-          // CORS not supported.
-          xhr = null;
-        }
-        return xhr;
-      };
-
-      const url = 'https://farama.org/api/projects.json';
-      const imagesBasepath = "https://farama.org/assets/images"
-      const method = 'GET';
-      let xhr = createCORSRequest(method, url);
-
-      xhr.onload = () => {
-        const jsonResponse = xhr.response;
-        const sections = {
-          "Core Projects": [],
-          "Foundation": [
-            {
-              name: "About",
-              link: "https://farama.org/about"
-            },
-            {
-              name: "Standards",
-              link: "https://farama.org/project_standards",
-            },
-            {
-              name: "Donate",
-              link: "https://farama.org/donations"
-            }
-          ],
-          "Mature Projects": {
-            "Documentation": [],
-          },
-          "Incubating Projects": {
-            "Documentation": [],
-            "Repositories": [],
-          }
-        }
-
-        // Categorize projects
-        Object.keys(jsonResponse).forEach(key => {
-          projectJson = jsonResponse[key];
-          if (projectJson.website !== null) {
-            projectJson.link = projectJson.website;
-          } else {
-            projectJson.link = projectJson.github;
-          }
-          if (projectJson.type === "core") {
-            sections["Core Projects"].push(projectJson)
-          } else if (projectJson.type == "mature") {
-            if (projectJson.website !== null) {
-              sections["Mature Projects"]["Documentation"].push(projectJson)
-            }
-          } else {
-            if (projectJson.website !== null) {
-              sections["Incubating Projects"]["Documentation"].push(projectJson)
-            } else {
-              sections["Incubating Projects"]["Repositories"].push(projectJson)
-            }
-          }
-        })
-
-        const menuContainer = document.querySelector(".farama-header-menu__body");
-
-        const stackedColumnElem = Object.assign(
-          document.createElement('div'), {
-            style: 'display: flex; flex-direction: column;'
-          }
-        );
-        const stackedKeys = new Set(["Core Projects", "Foundation"]);
-
-        Object.keys(sections).forEach((key, i) => {
-          const sectionElem = Object.assign(
-            document.createElement('div'), {
-              className:'farama-header-menu__section',
-            }
-          )
-          sectionElem.appendChild(Object.assign(document.createElement('span'),
-            {
-              className:'farama-header-menu__section-title' ,
-              innerText: key
-            }
-          ))
-          // is not a list
-          if (sections[key].constructor !== Array) {
-            const subSections = sections[key];
-            const subSectionContainerElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsections-container',
-                  style: 'display: flex'
-                }
-            )
-            Object.keys(subSections).forEach((subKey, i) => {
-              const subSectionElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsection',
-                }
-              )
-              subSectionElem.appendChild(Object.assign(document.createElement('span'),
-                {
-                  className:'farama-header-menu__subsection-title' ,
-                  innerText: subKey
-                }
-              ))
-              const ulElem = createProjectsList(subSections[subKey], key !== 'Foundation');
-              subSectionElem.appendChild(ulElem);
-              subSectionContainerElem.appendChild(subSectionElem);
-            })
-            sectionElem.appendChild(subSectionContainerElem);
-          } else {
-            const projects = sections[key];
-            const ulElem = createProjectsList(projects, true);
-            sectionElem.appendChild(ulElem);
-          }
-          if (stackedKeys.has(key)) {
-            if (!stackedColumnElem.parentNode) {
-              menuContainer.appendChild(stackedColumnElem);
-            }
-            stackedColumnElem.appendChild(sectionElem);
-          } else {
-            menuContainer.appendChild(sectionElem);
-          }
-        });
-      }
-
-      xhr.onerror = function() {
-        console.error("Unable to load projects");
-      };
-
-      xhr.send();
-    </script>
+    <script defer src="https://farama.org/assets/docs/shared.js"></script>
 
     
     <script>

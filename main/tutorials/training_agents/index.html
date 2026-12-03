@@ -7,20 +7,21 @@
     <meta property="og:title" content="Gymnasium Documentation" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="A standard API for reinforcement learning and a diverse set of reference environments (formerly Gym)" />
-    <meta property="og:url" content="https://gymnasium.farama.org/tutorials/training_agents/index.html" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../../genindex/" /><link rel="search" title="Search" href="../../search/" /><link rel="next" title="Action Masking in the Taxi Environment" href="action_masking_taxi/" /><link rel="prev" title="Load custom quadruped robot environments" href="../gymnasium_basics/load_quadruped_model/" />
-        <link rel="canonical" href="https://gymnasium.farama.org/tutorials/training_agents/index.html" />
+    <meta property="og:url" content="https://gymnasium.farama.org/tutorials/training_agents/" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="shortcut icon" href="../../_static/favicon.png"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.1 -->
+<link rel="alternate" type="text/markdown" href="index.md" /><link rel="index" title="Index" href="../../genindex/" /><link rel="search" title="Search" href="../../search/" /><link rel="next" title="Action Masking in the Taxi Environment" href="action_masking_taxi/" /><link rel="prev" title="Load custom quadruped robot environments" href="../gymnasium_basics/load_quadruped_model/" />
+        <link rel="canonical" href="https://gymnasium.farama.org/tutorials/training_agents/" />
+
+    <link rel="shortcut icon" href="../../_static/favicon.svg"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.3 -->
         <title>Training Agents - Gymnasium Documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast.css?v=9fbfb63d" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast.css?v=c1bb3f29" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=61a4c737" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast-extensions.css?v=42bfddca" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/celshast-extensions.css?v=229a3378" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/copybutton.css?v=a6a596f6" />
     
     
@@ -197,7 +198,7 @@
           <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
         </button>
       </div>
-      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
         <div class="visually-hidden">Toggle table of contents sidebar</div>
         <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
       </label>
@@ -245,6 +246,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../api/vector/">Vectorize</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Vectorize</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/wrappers/">Wrappers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../api/vector/autoreset/">Autoreset Mode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/async_vector_env/">AsyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/sync_vector_env/">SyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../api/vector/utils/">Utility functions</a></li>
@@ -291,7 +293,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../environments/mujoco/walker2d/">Walker2D</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../environments/atari/">Atari</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../environments/atari/">Atari (moved to the Arcade Learning Environment)</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../environments/third_party_environments/">External Environments</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
@@ -305,9 +307,6 @@
 </li>
 <li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="#">Training Agents</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><div class="visually-hidden">Toggle navigation of Training Agents</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="action_masking_taxi/">Action Masking in the Taxi Environment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="action_masking_taxi/#running-the-experiment">Running the Experiment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="action_masking_taxi/#visualizing-results">Visualizing Results</a></li>
-<li class="toctree-l2"><a class="reference internal" href="action_masking_taxi/#results-analysis">Results Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="blackjack_q_learning/">Solving Blackjack with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="frozenlake_q_learning/">Solving Frozenlake with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="mujoco_reinforce/">Training using REINFORCE for Mujoco</a></li>
@@ -319,7 +318,7 @@
 <p class="caption" role="heading"><span class="caption-text">Development</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium">Github</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://arxiv.org/abs/2407.17032">Paper</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7ff1795e8527f6443371c3933bdb52b-Abstract-Datasets_and_Benchmarks_Track.html">Paper</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../gymnasium_release_notes/">Gymnasium Release Notes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../gym_release_notes/">Gym Release Notes</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/README.md">Contribute to the Docs</a></li>
@@ -371,7 +370,7 @@
                 </svg>
               </button>
             </div>
-            <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+            <label class="toc-overlay-icon toc-content-icon" for="__toc">
               <div class="visually-hidden">Toggle table of contents sidebar</div>
               <i class="icon"><svg>
                   <use href="#svg-toc"></use>
@@ -383,10 +382,67 @@
             <section id="training-agents">
 <span id="sphx-glr-tutorials-training-agents"></span><h1>Training Agents<a class="headerlink" href="#training-agents" title="Link to this heading">¶</a></h1>
 <p id="gallery-section-name">The most common application of Gymnasium is for training RL agents. Therefore, these tutorials aim to show a range of example implementations for different environments.</p>
+<p>Each tutorial trains a small agent from scratch with a compact, readable algorithm, so the full loop
+(collecting experience, updating the policy or value function, and evaluating the result) stays
+visible instead of being hidden behind a training library.</p>
+<section id="what-the-tutorials-cover">
+<h2>What the tutorials cover<a class="headerlink" href="#what-the-tutorials-cover" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Solving Blackjack with Tabular Q-Learning</strong> - Q-learning with an epsilon-greedy policy on
+<code class="docutils literal notranslate"><span class="pre">Blackjack-v1</span></code>, including a heatmap of the learned state-action values.</p></li>
+<li><p><strong>Solving FrozenLake with Tabular Q-Learning</strong> - the same algorithm on <code class="docutils literal notranslate"><span class="pre">FrozenLake-v1</span></code>, compared
+across map sizes.</p></li>
+<li><p><strong>Action Masking in the Taxi Environment</strong> - tabular Q-learning on <code class="docutils literal notranslate"><span class="pre">Taxi-v4</span></code> with and without the
+<code class="docutils literal notranslate"><span class="pre">action_mask</span></code> that the environment returns in <code class="docutils literal notranslate"><span class="pre">info</span></code>.</p></li>
+<li><p><strong>Training using REINFORCE for Mujoco</strong> - a PyTorch implementation of REINFORCE, a Monte-Carlo
+policy gradient method, on <code class="docutils literal notranslate"><span class="pre">InvertedPendulum-v5</span></code>.</p></li>
+<li><p><strong>Speeding up A2C Training with Vector Envs</strong> - an A2C implementation trained with
+<code class="docutils literal notranslate"><span class="pre">SyncVectorEnv</span></code> and <code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv</span></code> on <code class="docutils literal notranslate"><span class="pre">LunarLander-v3</span></code>, showing how running environments in
+parallel increases throughput.</p></li>
+</ul>
+</section>
+<section id="requirements">
+<h2>Requirements<a class="headerlink" href="#requirements" title="Link to this heading">¶</a></h2>
+<p>The tutorials require Python 3.11 or newer, <code class="docutils literal notranslate"><span class="pre">gymnasium</span></code> with the <code class="docutils literal notranslate"><span class="pre">toy-text</span></code> extra (for Blackjack,
+FrozenLake and Taxi), and the plotting and progress-bar packages used by the training scripts:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="go">pip install "gymnasium[toy-text]" matplotlib pandas seaborn tqdm</span>
+</pre></div>
+</div>
+<p>The two deep reinforcement learning tutorials also need PyTorch and the extra for the environment
+they train on:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="go">pip install "gymnasium[mujoco,box2d]" torch</span>
+</pre></div>
+</div>
+<p><em>Training using REINFORCE for Mujoco</em> trains on <code class="docutils literal notranslate"><span class="pre">InvertedPendulum-v5</span></code> from the <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> extra and
+<em>Speeding up A2C Training with Vector Envs</em> trains on <code class="docutils literal notranslate"><span class="pre">LunarLander-v3</span></code> from the <code class="docutils literal notranslate"><span class="pre">box2d</span></code> extra.</p>
+</section>
+<section id="running-a-tutorial-locally">
+<h2>Running a tutorial locally<a class="headerlink" href="#running-a-tutorial-locally" title="Link to this heading">¶</a></h2>
+<p>Every tutorial page ends with a <em>Download Python source code</em> link. Save the file and run it from a
+terminal:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="go">python blackjack_q_learning.py</span>
+</pre></div>
+</div>
+<p>Training takes time: Blackjack trains for 100,000 episodes, FrozenLake for 2,000 episodes per run
+across several map sizes, Taxi for 5,000 episodes in each of 12 runs, REINFORCE for 5,000 episodes and A2C for 1,000 updates in several parallel
+environments. Lower the episode, update and timestep counts while experimenting, and raise them again
+for a final run.</p>
+<p>The vector environment tutorial explains how to wrap the training script in
+<code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">__name__</span> <span class="pre">==</span> <span class="pre">&quot;__main__&quot;:</span></code>, which <code class="docutils literal notranslate"><span class="pre">AsyncVectorEnv</span></code> needs on platforms that start processes with
+<code class="docutils literal notranslate"><span class="pre">spawn</span></code> (macOS and Windows).</p>
+</section>
+<section id="where-to-go-next">
+<h2>Where to go next<a class="headerlink" href="#where-to-go-next" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://gymnasium.farama.org/tutorials/gymnasium_basics/">Gymnasium Basics</a> covers the
+<code class="docutils literal notranslate"><span class="pre">reset</span></code> / <code class="docutils literal notranslate"><span class="pre">step</span></code> loop and wrappers if you are new to Gymnasium.</p></li>
+<li><p><a class="reference external" href="https://gymnasium.farama.org/api/vector/">Vector environments</a> documents the vector API used by
+the A2C tutorial.</p></li>
+</ul>
 <div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="This tutorial demonstrates how to use action masking in the Taxi environment to improve reinfor..."><img alt="" src="../../_images/sphx_glr_action_masking_taxi_thumb.png" />
 <p><a class="reference internal" href="action_masking_taxi/#sphx-glr-tutorials-training-agents-action-masking-taxi-py"><span class="std std-ref">Action Masking in the Taxi Environment</span></a></p>
   <div class="sphx-glr-thumbnail-title">Action Masking in the Taxi Environment</div>
-</div><div class="sphx-glr-thumbcontainer" tooltip="This tutorial trains an agent for BlackJack using tabular Q-learning."><img alt="" src="../../_images/sphx_glr_blackjack_q_learning_thumb.png" />
+</div><div class="sphx-glr-thumbcontainer" tooltip="This tutorial trains an agent for BlackJack using tabular Q-learning. /introduction/train_agent..."><img alt="" src="../../_images/sphx_glr_blackjack_q_learning_thumb.png" />
 <p><a class="reference internal" href="blackjack_q_learning/#sphx-glr-tutorials-training-agents-blackjack-q-learning-py"><span class="std std-ref">Solving Blackjack with Tabular Q-Learning</span></a></p>
   <div class="sphx-glr-thumbnail-title">Solving Blackjack with Tabular Q-Learning</div>
 </div><div class="sphx-glr-thumbcontainer" tooltip="This tutorial trains an agent for FrozenLake using tabular Q-learning."><img alt="" src="../../_images/sphx_glr_frozenlake_q_learning_thumb.png" />
@@ -395,11 +451,12 @@
 </div><div class="sphx-glr-thumbcontainer" tooltip="This tutorial implements REINFORCE with neural networks for a MuJoCo environment."><img alt="" src="../../_images/sphx_glr_mujoco_reinforce_thumb.png" />
 <p><a class="reference internal" href="mujoco_reinforce/#sphx-glr-tutorials-training-agents-mujoco-reinforce-py"><span class="std std-ref">Training using REINFORCE for Mujoco</span></a></p>
   <div class="sphx-glr-thumbnail-title">Training using REINFORCE for Mujoco</div>
-</div><div class="sphx-glr-thumbcontainer" tooltip="This tutorial demonstrates training with vector environments to it speed up."><img alt="" src="../../_images/sphx_glr_vector_a2c_thumb.png" />
+</div><div class="sphx-glr-thumbcontainer" tooltip="This tutorial demonstrates training with vector environments to speed it up. It assumes familia..."><img alt="" src="../../_images/sphx_glr_vector_a2c_thumb.png" />
 <p><a class="reference internal" href="vector_a2c/#sphx-glr-tutorials-training-agents-vector-a2c-py"><span class="std std-ref">Speeding up A2C Training with Vector Envs</span></a></p>
   <div class="sphx-glr-thumbnail-title">Speeding up A2C Training with Vector Envs</div>
 </div></div><div class="toctree-wrapper compound">
 </div>
+</section>
 </section>
 
           </article>
@@ -437,6 +494,7 @@
               <div class="copyright">
                 Copyright &#169; 2026 Farama Foundation
               </div>
+              <script defer src="../../_static/farama/copyright-year.js"></script>
               <!--
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -459,8 +517,30 @@
           
         </footer>
       </div>
-      <aside class="toc-drawer no-toc">
+      <aside class="toc-drawer">
         
+        
+        <div class="toc-sticky toc-scroll">
+          <div class="toc-title-container">
+            <span class="toc-title">
+              On this page
+            </span>
+          </div>
+          <div class="toc-tree-container">
+            <div class="toc-tree">
+              <ul>
+<li><a class="reference internal" href="#">Training Agents</a><ul>
+<li><a class="reference internal" href="#what-the-tutorials-cover">What the tutorials cover</a></li>
+<li><a class="reference internal" href="#requirements">Requirements</a></li>
+<li><a class="reference internal" href="#running-a-tutorial-locally">Running a tutorial locally</a></li>
+<li><a class="reference internal" href="#where-to-go-next">Where to go next</a></li>
+</ul>
+</li>
+</ul>
+
+            </div>
+          </div>
+        </div>
         
         
       </aside>
@@ -543,186 +623,13 @@
     <script src="../../_static/documentation_options.js?v=74824699"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../_static/scripts/celshast.js?v=a788a8c6"></script>
+    <script src="../../_static/scripts/celshast.js?v=87571037"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=ccdb6887"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     
-    <script>
-
-      const createProjectsList = (projects, displayImages) => {
-        const ulElem = Object.assign(document.createElement('ul'),
-          {
-            className:'farama-header-menu-list',
-          }
-        )
-        for (let project of projects) {
-          const liElem = document.createElement("li");
-          const aElem = Object.assign(document.createElement("a"),
-            {
-              href: project.link
-            }
-          );
-          liElem.appendChild(aElem);
-          if (displayImages) {
-            const imgElem = Object.assign(document.createElement("img"),
-              {
-                src: project.image ? imagesBasepath + project.image : imagesBasepath + "/farama_black.svg",
-                alt: `${project.name} logo`,
-                className: "farama-black-logo-invert"
-              }
-            );
-            aElem.appendChild(imgElem);
-          }
-          aElem.appendChild(document.createTextNode(project.name));
-          ulElem.appendChild(liElem);
-        }
-        return ulElem;
-      }
-
-      // Create menu with Farama projects by using the API at farama.org/api/projects.json
-      const createCORSRequest = (method, url) => {
-        let xhr = new XMLHttpRequest();
-        xhr.responseType = 'json';
-
-        if ("withCredentials" in xhr) {
-          xhr.open(method, url, true);
-        } else if (typeof XDomainRequest != "undefined") {
-          // IE8 & IE9
-          xhr = new XDomainRequest();
-          xhr.open(method, url);
-        } else {
-          // CORS not supported.
-          xhr = null;
-        }
-        return xhr;
-      };
-
-      const url = 'https://farama.org/api/projects.json';
-      const imagesBasepath = "https://farama.org/assets/images"
-      const method = 'GET';
-      let xhr = createCORSRequest(method, url);
-
-      xhr.onload = () => {
-        const jsonResponse = xhr.response;
-        const sections = {
-          "Core Projects": [],
-          "Foundation": [
-            {
-              name: "About",
-              link: "https://farama.org/about"
-            },
-            {
-              name: "Standards",
-              link: "https://farama.org/project_standards",
-            },
-            {
-              name: "Donate",
-              link: "https://farama.org/donations"
-            }
-          ],
-          "Mature Projects": {
-            "Documentation": [],
-          },
-          "Incubating Projects": {
-            "Documentation": [],
-            "Repositories": [],
-          }
-        }
-
-        // Categorize projects
-        Object.keys(jsonResponse).forEach(key => {
-          projectJson = jsonResponse[key];
-          if (projectJson.website !== null) {
-            projectJson.link = projectJson.website;
-          } else {
-            projectJson.link = projectJson.github;
-          }
-          if (projectJson.type === "core") {
-            sections["Core Projects"].push(projectJson)
-          } else if (projectJson.type == "mature") {
-            if (projectJson.website !== null) {
-              sections["Mature Projects"]["Documentation"].push(projectJson)
-            }
-          } else {
-            if (projectJson.website !== null) {
-              sections["Incubating Projects"]["Documentation"].push(projectJson)
-            } else {
-              sections["Incubating Projects"]["Repositories"].push(projectJson)
-            }
-          }
-        })
-
-        const menuContainer = document.querySelector(".farama-header-menu__body");
-
-        const stackedColumnElem = Object.assign(
-          document.createElement('div'), {
-            style: 'display: flex; flex-direction: column;'
-          }
-        );
-        const stackedKeys = new Set(["Core Projects", "Foundation"]);
-
-        Object.keys(sections).forEach((key, i) => {
-          const sectionElem = Object.assign(
-            document.createElement('div'), {
-              className:'farama-header-menu__section',
-            }
-          )
-          sectionElem.appendChild(Object.assign(document.createElement('span'),
-            {
-              className:'farama-header-menu__section-title' ,
-              innerText: key
-            }
-          ))
-          // is not a list
-          if (sections[key].constructor !== Array) {
-            const subSections = sections[key];
-            const subSectionContainerElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsections-container',
-                  style: 'display: flex'
-                }
-            )
-            Object.keys(subSections).forEach((subKey, i) => {
-              const subSectionElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsection',
-                }
-              )
-              subSectionElem.appendChild(Object.assign(document.createElement('span'),
-                {
-                  className:'farama-header-menu__subsection-title' ,
-                  innerText: subKey
-                }
-              ))
-              const ulElem = createProjectsList(subSections[subKey], key !== 'Foundation');
-              subSectionElem.appendChild(ulElem);
-              subSectionContainerElem.appendChild(subSectionElem);
-            })
-            sectionElem.appendChild(subSectionContainerElem);
-          } else {
-            const projects = sections[key];
-            const ulElem = createProjectsList(projects, true);
-            sectionElem.appendChild(ulElem);
-          }
-          if (stackedKeys.has(key)) {
-            if (!stackedColumnElem.parentNode) {
-              menuContainer.appendChild(stackedColumnElem);
-            }
-            stackedColumnElem.appendChild(sectionElem);
-          } else {
-            menuContainer.appendChild(sectionElem);
-          }
-        });
-      }
-
-      xhr.onerror = function() {
-        console.error("Unable to load projects");
-      };
-
-      xhr.send();
-    </script>
+    <script defer src="https://farama.org/assets/docs/shared.js"></script>
 
     
     <script>

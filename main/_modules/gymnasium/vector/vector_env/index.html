@@ -7,19 +7,19 @@
     <meta property="og:title" content="Gymnasium Documentation" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="A standard API for reinforcement learning and a diverse set of reference environments (formerly Gym)" />
-    <meta property="og:url" content="https://gymnasium.farama.org/_modules/gymnasium/vector/vector_env.html" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><link rel="index" title="Index" href="../../../../genindex/" /><link rel="search" title="Search" href="../../../../search/" />
-        <link rel="canonical" href="https://gymnasium.farama.org/_modules/gymnasium/vector/vector_env.html" />
+    <meta property="og:url" content="https://gymnasium.farama.org/_modules/gymnasium/vector/vector_env/" /><meta property="og:image" content="https://gymnasium.farama.org/_static/img/gymnasium-github.png" /><meta name="twitter:card" content="summary_large_image"><link rel="index" title="Index" href="../../../../genindex/" /><link rel="search" title="Search" href="../../../../search/" />
+        <link rel="canonical" href="https://gymnasium.farama.org/_modules/gymnasium/vector/vector_env/" />
 
-    <link rel="shortcut icon" href="../../../../_static/favicon.png"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.1 -->
+    <link rel="shortcut icon" href="../../../../_static/favicon.svg"/><!-- Generated with Sphinx 7.4.7 and Celshast 0.0.3 -->
         <title>gymnasium.vector.vector_env - Gymnasium Documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/styles/celshast.css?v=9fbfb63d" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/styles/celshast.css?v=c1bb3f29" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=61a4c737" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/styles/celshast-extensions.css?v=42bfddca" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/styles/celshast-extensions.css?v=229a3378" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/css/copybutton.css?v=a6a596f6" />
     
     
@@ -244,6 +244,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../../api/vector/">Vectorize</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Vectorize</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../../api/vector/wrappers/">Wrappers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../api/vector/autoreset/">Autoreset Mode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../api/vector/async_vector_env/">AsyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../api/vector/sync_vector_env/">SyncVectorEnv</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../api/vector/utils/">Utility functions</a></li>
@@ -290,7 +291,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../../environments/mujoco/walker2d/">Walker2D</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../environments/atari/">Atari</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../environments/atari/">Atari (moved to the Arcade Learning Environment)</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../../environments/third_party_environments/">External Environments</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
@@ -304,9 +305,6 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../../tutorials/training_agents/">Training Agents</a><input class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><div class="visually-hidden">Toggle navigation of Training Agents</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/action_masking_taxi/">Action Masking in the Taxi Environment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/action_masking_taxi/#running-the-experiment">Running the Experiment</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/action_masking_taxi/#visualizing-results">Visualizing Results</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/action_masking_taxi/#results-analysis">Results Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/blackjack_q_learning/">Solving Blackjack with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/frozenlake_q_learning/">Solving Frozenlake with Tabular Q-Learning</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../tutorials/training_agents/mujoco_reinforce/">Training using REINFORCE for Mujoco</a></li>
@@ -318,7 +316,7 @@
 <p class="caption" role="heading"><span class="caption-text">Development</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium">Github</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://arxiv.org/abs/2407.17032">Paper</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7ff1795e8527f6443371c3933bdb52b-Abstract-Datasets_and_Benchmarks_Track.html">Paper</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../../gymnasium_release_notes/">Gymnasium Release Notes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../../gym_release_notes/">Gym Release Notes</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/README.md">Contribute to the Docs</a></li>
@@ -410,12 +408,79 @@
 <span class="p">]</span>
 
 
+<div class="viewcode-block" id="AutoresetMode">
+<a class="viewcode-back" href="../../../../api/vector/autoreset/#gymnasium.vector.AutoresetMode">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">AutoresetMode</span><span class="p">(</span><span class="n">Enum</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""Enum representing the different autoreset modes, next step, same step and disabled."""</span>
+<span class="w">    </span><span class="sd">"""The autoreset modes of a vector environment, deciding when a sub-environment is reset after its episode ends.</span>
 
+<span class="sd">    The mode of a vector environment is given by ``metadata["autoreset_mode"]`` and, for :class:`SyncVectorEnv` and</span>
+<span class="sd">    :class:`AsyncVectorEnv`, is set with the ``autoreset_mode`` argument (an ``AutoresetMode`` or its string value).</span>
+<span class="sd">    See https://gymnasium.farama.org/main/api/vector/autoreset/</span>
+<span class="sd">    for details and example training loops for each mode.</span>
+
+<span class="sd">    Examples:</span>
+<span class="sd">        The first sub-environment's episode is truncated on the first step, the second sub-environment's continues.</span>
+
+<span class="sd">        &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">        &gt;&gt;&gt; import gymnasium as gym</span>
+<span class="sd">        &gt;&gt;&gt; from gymnasium.vector import AutoresetMode, SyncVectorEnv</span>
+<span class="sd">        &gt;&gt;&gt; env_fns = [lambda: gym.make("CartPole-v1", max_episode_steps=1), lambda: gym.make("CartPole-v1")]</span>
+
+<span class="sd">        Next-step (default), the sub-environment is reset on the following step, ignoring its action, with zero reward</span>
+
+<span class="sd">        &gt;&gt;&gt; envs = SyncVectorEnv(env_fns, autoreset_mode=AutoresetMode.NEXT_STEP)</span>
+<span class="sd">        &gt;&gt;&gt; envs.metadata["autoreset_mode"]</span>
+<span class="sd">        &lt;AutoresetMode.NEXT_STEP: 'NextStep'&gt;</span>
+<span class="sd">        &gt;&gt;&gt; _ = envs.reset(seed=0)</span>
+<span class="sd">        &gt;&gt;&gt; obs, rewards, terminations, truncations, infos = envs.step(np.array([1, 1]))</span>
+<span class="sd">        &gt;&gt;&gt; rewards, truncations</span>
+<span class="sd">        (array([1., 1.]), array([ True, False]))</span>
+<span class="sd">        &gt;&gt;&gt; obs, rewards, terminations, truncations, infos = envs.step(np.array([1, 1]))</span>
+<span class="sd">        &gt;&gt;&gt; obs[0]  # the reset observation</span>
+<span class="sd">        array([0.03132702, 0.04127556, 0.01066358, 0.02294966], dtype=float32)</span>
+<span class="sd">        &gt;&gt;&gt; rewards, truncations</span>
+<span class="sd">        (array([0., 1.]), array([False, False]))</span>
+<span class="sd">        &gt;&gt;&gt; envs.close()</span>
+
+<span class="sd">        Same-step, the sub-environment is reset within the same step, with the final observation and info in ``infos``</span>
+
+<span class="sd">        &gt;&gt;&gt; envs = SyncVectorEnv(env_fns, autoreset_mode="SameStep")</span>
+<span class="sd">        &gt;&gt;&gt; _ = envs.reset(seed=0)</span>
+<span class="sd">        &gt;&gt;&gt; obs, rewards, terminations, truncations, infos = envs.step(np.array([1, 1]))</span>
+<span class="sd">        &gt;&gt;&gt; obs[0]  # the reset observation</span>
+<span class="sd">        array([0.03132702, 0.04127556, 0.01066358, 0.02294966], dtype=float32)</span>
+<span class="sd">        &gt;&gt;&gt; rewards, truncations</span>
+<span class="sd">        (array([1., 1.]), array([ True, False]))</span>
+<span class="sd">        &gt;&gt;&gt; infos["_final_obs"]</span>
+<span class="sd">        array([ True, False])</span>
+<span class="sd">        &gt;&gt;&gt; infos["final_obs"][0]</span>
+<span class="sd">        array([ 0.01323574,  0.17272775, -0.04686959, -0.3551522 ], dtype=float32)</span>
+<span class="sd">        &gt;&gt;&gt; envs.close()</span>
+
+<span class="sd">        Disabled, the sub-environment must be reset by the user with a ``reset_mask``, other sub-environments are unaffected</span>
+
+<span class="sd">        &gt;&gt;&gt; envs = SyncVectorEnv(env_fns, autoreset_mode=AutoresetMode.DISABLED)</span>
+<span class="sd">        &gt;&gt;&gt; _ = envs.reset(seed=0)</span>
+<span class="sd">        &gt;&gt;&gt; obs, rewards, terminations, truncations, infos = envs.step(np.array([1, 1]))</span>
+<span class="sd">        &gt;&gt;&gt; obs</span>
+<span class="sd">        array([[ 0.01323574,  0.17272775, -0.04686959, -0.3551522 ],</span>
+<span class="sd">               [ 0.00208309,  0.24066003, -0.03468674, -0.2588293 ]],</span>
+<span class="sd">              dtype=float32)</span>
+<span class="sd">        &gt;&gt;&gt; obs, infos = envs.reset(options={"reset_mask": np.logical_or(terminations, truncations)})</span>
+<span class="sd">        &gt;&gt;&gt; obs</span>
+<span class="sd">        array([[ 0.03132702,  0.04127556,  0.01066358,  0.02294966],</span>
+<span class="sd">               [ 0.00208309,  0.24066003, -0.03468674, -0.2588293 ]],</span>
+<span class="sd">              dtype=float32)</span>
+<span class="sd">        &gt;&gt;&gt; envs.close()</span>
+<span class="sd">    """</span>
+
+    <span class="c1">#: Sub-environments are reset on the step after their episode ends (the default).</span>
     <span class="n">NEXT_STEP</span> <span class="o">=</span> <span class="s2">"NextStep"</span>
+    <span class="c1">#: Sub-environments are reset within the step that their episode ends.</span>
     <span class="n">SAME_STEP</span> <span class="o">=</span> <span class="s2">"SameStep"</span>
-    <span class="n">DISABLED</span> <span class="o">=</span> <span class="s2">"Disabled"</span>
+    <span class="c1">#: Sub-environments are not reset automatically, use ``reset(options={"reset_mask": mask})``.</span>
+    <span class="n">DISABLED</span> <span class="o">=</span> <span class="s2">"Disabled"</span></div>
+
 
 
 <div class="viewcode-block" id="VectorEnv">
@@ -436,12 +501,16 @@
 <span class="sd">    vector environments that contains several unique arguments for modifying environment qualities, number of environment,</span>
 <span class="sd">    vectorizer type, vectorizer arguments.</span>
 
-<span class="sd">    To avoid having to wait for all sub-environments to terminated before resetting, implementations can autoreset</span>
-<span class="sd">    sub-environments on episode end (`terminated or truncated is True`). This is crucial for correct implementing training</span>
-<span class="sd">    algorithms with vector environments. By default, Gymnasium's implementation uses `next-step` autoreset, with</span>
-<span class="sd">    :class:`AutoresetMode` enum as the options. The mode used by vector environment should be available in `metadata["autoreset_mode"]`.</span>
-<span class="sd">    Warning, some vector implementations or training algorithms will only support particular autoreset modes.</span>
-<span class="sd">    For more information, read https://farama.org/Vector-Autoreset-Mode.</span>
+<span class="sd">    To avoid having to wait for all sub-environments to end before resetting, sub-environments are reset individually</span>
+<span class="sd">    when their episode ends (`terminated or truncated is True`), with the :class:`AutoresetMode` deciding when:</span>
+<span class="sd">    on the next step (``AutoresetMode.NEXT_STEP``, the default for Gymnasium's implementations), within the same step</span>
+<span class="sd">    (``AutoresetMode.SAME_STEP``) or only when the user calls ``reset(options={"reset_mask": mask})``</span>
+<span class="sd">    (``AutoresetMode.DISABLED``). The mode used by a vector environment should be available in ``metadata["autoreset_mode"]``.</span>
+<span class="sd">    As the mode changes what :meth:`step` returns at the end of an episode, training code must handle it correctly.</span>
+<span class="sd">    Warning, some vector implementations, wrappers or training algorithms will only support particular autoreset modes.</span>
+<span class="sd">    See https://gymnasium.farama.org/main/api/vector/autoreset/</span>
+<span class="sd">    for each mode's behaviour and example training loops,</span>
+<span class="sd">    and https://farama.org/Vector-Autoreset-Mode for background.</span>
 
 <span class="sd">    Note:</span>
 <span class="sd">        The info parameter of :meth:`reset` and :meth:`step` was originally implemented before v0.25 as a list</span>
@@ -527,7 +596,8 @@
 
 <span class="sd">        Args:</span>
 <span class="sd">            seed: The environment reset seed</span>
-<span class="sd">            options: If to return the options</span>
+<span class="sd">            options: Additional information to specify how the environments are reset</span>
+<span class="sd">                (optional, depending on the specific environment)</span>
 
 <span class="sd">        Returns:</span>
 <span class="sd">            A batch of observations and info from the vectorized environment.</span>
@@ -562,8 +632,20 @@
 <span class="sd">            Batch of (observations, rewards, terminations, truncations, infos)</span>
 
 <span class="sd">        Note:</span>
-<span class="sd">            As the vector environments autoreset for a terminating and truncating sub-environments, this will occur on</span>
-<span class="sd">            the next step after `terminated or truncated is True`.</span>
+<span class="sd">            What is returned for a sub-environment whose episode ends depends on the autoreset mode,</span>
+<span class="sd">            ``metadata["autoreset_mode"]``, see</span>
+<span class="sd">            https://gymnasium.farama.org/main/api/vector/autoreset/.</span>
+
+<span class="sd">            - ``AutoresetMode.NEXT_STEP`` (default) - The final observation, reward, termination, truncation and info</span>
+<span class="sd">              are returned as normal. On the next step, the sub-environment's action is ignored and it is reset,</span>
+<span class="sd">              returning the reset observation and info with a reward of zero and no termination or truncation.</span>
+<span class="sd">            - ``AutoresetMode.SAME_STEP`` - The sub-environment is reset within the same step, returning the reset</span>
+<span class="sd">              observation and info with the final reward, termination and truncation. The final observation and info</span>
+<span class="sd">              are in ``infos["final_obs"]`` and ``infos["final_info"]``, masked by ``infos["_final_obs"]`` and</span>
+<span class="sd">              ``infos["_final_info"]``.</span>
+<span class="sd">            - ``AutoresetMode.DISABLED`` - The final observation, reward, termination, truncation and info are</span>
+<span class="sd">              returned as normal, and the sub-environment must be reset with ``reset(options={"reset_mask": mask})``</span>
+<span class="sd">              before it is stepped again.</span>
 
 <span class="sd">        Example:</span>
 <span class="sd">            &gt;&gt;&gt; import gymnasium as gym</span>
@@ -581,7 +663,7 @@
 <span class="sd">            array([1., 1., 1.])</span>
 <span class="sd">            &gt;&gt;&gt; terminations</span>
 <span class="sd">            array([False, False, False])</span>
-<span class="sd">            &gt;&gt;&gt; terminations</span>
+<span class="sd">            &gt;&gt;&gt; truncations</span>
 <span class="sd">            array([False, False, False])</span>
 <span class="sd">            &gt;&gt;&gt; infos</span>
 <span class="sd">            {}</span>
@@ -950,6 +1032,8 @@
 <span class="w">    </span><span class="sd">"""Wraps the vectorized environment to allow a modular transformation of the observation.</span>
 
 <span class="sd">    Equivalent to :class:`gymnasium.ObservationWrapper` for vectorized environments.</span>
+
+<span class="sd">    Same-step autoreset is not supported as ``info["final_obs"]`` is not transformed.</span>
 <span class="sd">    """</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">env</span><span class="p">:</span> <span class="n">VectorEnv</span><span class="p">[</span><span class="n">ObsType</span><span class="p">,</span> <span class="n">ActType</span><span class="p">,</span> <span class="n">ArrayType</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
@@ -1064,12 +1148,45 @@
 <span class="sd">        """</span>
         <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">env</span><span class="p">)</span>
 
+        <span class="bp">self</span><span class="o">.</span><span class="n">_autoreset_mode</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">env</span><span class="o">.</span><span class="n">metadata</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+            <span class="s2">"autoreset_mode"</span><span class="p">,</span> <span class="n">AutoresetMode</span><span class="o">.</span><span class="n">NEXT_STEP</span>
+        <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_prev_dones</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">num_envs</span><span class="p">,),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">bool_</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">reset</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">options</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ObsType</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""Resets the environment and the tracking of which sub-environments will autoreset on the next step."""</span>
+        <span class="k">if</span> <span class="n">options</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="s2">"reset_mask"</span> <span class="ow">in</span> <span class="n">options</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_prev_dones</span><span class="p">[</span><span class="n">options</span><span class="p">[</span><span class="s2">"reset_mask"</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">False</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_prev_dones</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">num_envs</span><span class="p">,),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">bool_</span><span class="p">)</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">env</span><span class="o">.</span><span class="n">reset</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">,</span> <span class="n">options</span><span class="o">=</span><span class="n">options</span><span class="p">)</span>
+
     <span class="k">def</span><span class="w"> </span><span class="nf">step</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">actions</span><span class="p">:</span> <span class="n">ActType</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ObsType</span><span class="p">,</span> <span class="n">ArrayType</span><span class="p">,</span> <span class="n">ArrayType</span><span class="p">,</span> <span class="n">ArrayType</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
-<span class="w">        </span><span class="sd">"""Steps through the environment returning a reward modified by :meth:`reward`."""</span>
+<span class="w">        </span><span class="sd">"""Steps through the environment returning a reward modified by :meth:`reward`.</span>
+
+<span class="sd">        For next-step autoreset, the reward of a sub-environment's autoreset step is not an environment reward</span>
+<span class="sd">        therefore, it is returned unmodified, equivalent to applying the wrapper to each sub-environment.</span>
+<span class="sd">        """</span>
         <span class="n">observations</span><span class="p">,</span> <span class="n">rewards</span><span class="p">,</span> <span class="n">terminations</span><span class="p">,</span> <span class="n">truncations</span><span class="p">,</span> <span class="n">infos</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">env</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">actions</span><span class="p">)</span>
-        <span class="k">return</span> <span class="n">observations</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">rewards</span><span class="p">(</span><span class="n">rewards</span><span class="p">),</span> <span class="n">terminations</span><span class="p">,</span> <span class="n">truncations</span><span class="p">,</span> <span class="n">infos</span>
+
+        <span class="n">transformed_rewards</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">rewards</span><span class="p">(</span><span class="n">rewards</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_autoreset_mode</span> <span class="o">!=</span> <span class="n">AutoresetMode</span><span class="o">.</span><span class="n">NEXT_STEP</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">observations</span><span class="p">,</span> <span class="n">transformed_rewards</span><span class="p">,</span> <span class="n">terminations</span><span class="p">,</span> <span class="n">truncations</span><span class="p">,</span> <span class="n">infos</span>
+
+        <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_prev_dones</span><span class="p">):</span>
+            <span class="n">transformed_rewards</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_prev_dones</span><span class="p">,</span> <span class="n">rewards</span><span class="p">,</span> <span class="n">transformed_rewards</span>
+            <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_prev_dones</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">logical_or</span><span class="p">(</span><span class="n">terminations</span><span class="p">,</span> <span class="n">truncations</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">observations</span><span class="p">,</span> <span class="n">transformed_rewards</span><span class="p">,</span> <span class="n">terminations</span><span class="p">,</span> <span class="n">truncations</span><span class="p">,</span> <span class="n">infos</span>
 
 <div class="viewcode-block" id="VectorRewardWrapper.rewards">
 <a class="viewcode-back" href="../../../../api/vector/wrappers/#gymnasium.vector.VectorRewardWrapper.rewards">[docs]</a>
@@ -1099,6 +1216,7 @@
               <div class="copyright">
                 Copyright &#169; 2026 Farama Foundation
               </div>
+              <script defer src="../../../../_static/farama/copyright-year.js"></script>
               <!--
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -1205,184 +1323,11 @@
     <script src="../../../../_static/documentation_options.js?v=74824699"></script>
     <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../../../_static/scripts/celshast.js?v=a788a8c6"></script>
+    <script src="../../../../_static/scripts/celshast.js?v=87571037"></script>
     <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../../../_static/copybutton.js?v=ccdb6887"></script>
     
-    <script>
-
-      const createProjectsList = (projects, displayImages) => {
-        const ulElem = Object.assign(document.createElement('ul'),
-          {
-            className:'farama-header-menu-list',
-          }
-        )
-        for (let project of projects) {
-          const liElem = document.createElement("li");
-          const aElem = Object.assign(document.createElement("a"),
-            {
-              href: project.link
-            }
-          );
-          liElem.appendChild(aElem);
-          if (displayImages) {
-            const imgElem = Object.assign(document.createElement("img"),
-              {
-                src: project.image ? imagesBasepath + project.image : imagesBasepath + "/farama_black.svg",
-                alt: `${project.name} logo`,
-                className: "farama-black-logo-invert"
-              }
-            );
-            aElem.appendChild(imgElem);
-          }
-          aElem.appendChild(document.createTextNode(project.name));
-          ulElem.appendChild(liElem);
-        }
-        return ulElem;
-      }
-
-      // Create menu with Farama projects by using the API at farama.org/api/projects.json
-      const createCORSRequest = (method, url) => {
-        let xhr = new XMLHttpRequest();
-        xhr.responseType = 'json';
-
-        if ("withCredentials" in xhr) {
-          xhr.open(method, url, true);
-        } else if (typeof XDomainRequest != "undefined") {
-          // IE8 & IE9
-          xhr = new XDomainRequest();
-          xhr.open(method, url);
-        } else {
-          // CORS not supported.
-          xhr = null;
-        }
-        return xhr;
-      };
-
-      const url = 'https://farama.org/api/projects.json';
-      const imagesBasepath = "https://farama.org/assets/images"
-      const method = 'GET';
-      let xhr = createCORSRequest(method, url);
-
-      xhr.onload = () => {
-        const jsonResponse = xhr.response;
-        const sections = {
-          "Core Projects": [],
-          "Foundation": [
-            {
-              name: "About",
-              link: "https://farama.org/about"
-            },
-            {
-              name: "Standards",
-              link: "https://farama.org/project_standards",
-            },
-            {
-              name: "Donate",
-              link: "https://farama.org/donations"
-            }
-          ],
-          "Mature Projects": {
-            "Documentation": [],
-          },
-          "Incubating Projects": {
-            "Documentation": [],
-            "Repositories": [],
-          }
-        }
-
-        // Categorize projects
-        Object.keys(jsonResponse).forEach(key => {
-          projectJson = jsonResponse[key];
-          if (projectJson.website !== null) {
-            projectJson.link = projectJson.website;
-          } else {
-            projectJson.link = projectJson.github;
-          }
-          if (projectJson.type === "core") {
-            sections["Core Projects"].push(projectJson)
-          } else if (projectJson.type == "mature") {
-            if (projectJson.website !== null) {
-              sections["Mature Projects"]["Documentation"].push(projectJson)
-            }
-          } else {
-            if (projectJson.website !== null) {
-              sections["Incubating Projects"]["Documentation"].push(projectJson)
-            } else {
-              sections["Incubating Projects"]["Repositories"].push(projectJson)
-            }
-          }
-        })
-
-        const menuContainer = document.querySelector(".farama-header-menu__body");
-
-        const stackedColumnElem = Object.assign(
-          document.createElement('div'), {
-            style: 'display: flex; flex-direction: column;'
-          }
-        );
-        const stackedKeys = new Set(["Core Projects", "Foundation"]);
-
-        Object.keys(sections).forEach((key, i) => {
-          const sectionElem = Object.assign(
-            document.createElement('div'), {
-              className:'farama-header-menu__section',
-            }
-          )
-          sectionElem.appendChild(Object.assign(document.createElement('span'),
-            {
-              className:'farama-header-menu__section-title' ,
-              innerText: key
-            }
-          ))
-          // is not a list
-          if (sections[key].constructor !== Array) {
-            const subSections = sections[key];
-            const subSectionContainerElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsections-container',
-                  style: 'display: flex'
-                }
-            )
-            Object.keys(subSections).forEach((subKey, i) => {
-              const subSectionElem = Object.assign(
-                document.createElement('div'), {
-                  className:'farama-header-menu__subsection',
-                }
-              )
-              subSectionElem.appendChild(Object.assign(document.createElement('span'),
-                {
-                  className:'farama-header-menu__subsection-title' ,
-                  innerText: subKey
-                }
-              ))
-              const ulElem = createProjectsList(subSections[subKey], key !== 'Foundation');
-              subSectionElem.appendChild(ulElem);
-              subSectionContainerElem.appendChild(subSectionElem);
-            })
-            sectionElem.appendChild(subSectionContainerElem);
-          } else {
-            const projects = sections[key];
-            const ulElem = createProjectsList(projects, true);
-            sectionElem.appendChild(ulElem);
-          }
-          if (stackedKeys.has(key)) {
-            if (!stackedColumnElem.parentNode) {
-              menuContainer.appendChild(stackedColumnElem);
-            }
-            stackedColumnElem.appendChild(sectionElem);
-          } else {
-            menuContainer.appendChild(sectionElem);
-          }
-        });
-      }
-
-      xhr.onerror = function() {
-        console.error("Unable to load projects");
-      };
-
-      xhr.send();
-    </script>
+    <script defer src="https://farama.org/assets/docs/shared.js"></script>
 
     
     <script>
